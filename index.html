@@ -1,0 +1,384 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Практикум ВсОШ · Вебинары 01–05</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:900px;background:#eff4f6;color:#102e41;font:17px/1.53 system-ui;padding:16px}header,section{padding:clamp(16px,4vw,36px);background:white;border-radius:20px;margin:12px 0}header,pre{background:#092d40;color:white}h1,h2{line-height:1.15;margin:12px 0}h1{font-size:clamp(28px,5vw,46px)}small,b,a{color:#006e69;font-weight:700}header small{color:#71e4cd}nav{display:flex;flex-wrap:wrap;gap:8px}nav a,button{background:#cdf6ed;color:#064c48;text-decoration:none;padding:7px 12px;border:0;border-radius:9px;cursor:pointer;font:inherit}input{width:100%;padding:12px;border:0;border-radius:8px;font:inherit;margin:8px 0 16px}table{border-collapse:collapse;width:100%;font-size:.92em}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #d4e4e6;vertical-align:top}pre{padding:16px;border-radius:12px;overflow:auto;font:15px/1.55 monospace}aside{background:#fff2d6;padding:14px;border-left:4px solid #ecae39}footer{padding:16px;font-size:14px}code{font-weight:bold}button{margin:0 6px 6px 0}@media print{nav,button,input{display:none}pre{white-space:pre-wrap;color:black}header{color:black}section{break-inside:avoid}}
+
+body{max-width:1220px;background:#edf2f2;font:16px/1.58 system-ui;color:#162f39;padding:0 20px}
+header{margin:0 0 22px;background:#092e37;display:flex;align-items:center;justify-content:space-between;border-radius:0 0 24px 24px;padding:32px 38px;color:#c5e1df}
+h1{color:white;letter-spacing:-.04em}header svg{width:245px}small{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+main{display:grid;grid-template-columns:278px minmax(0,1fr);gap:24px}
+nav{display:block;position:sticky;top:14px;align-self:start}nav a{display:flex;gap:14px;margin:4px 0;padding:13px;font-weight:600;background:transparent;color:#244451;align-items:center}
+nav a:hover,button:hover{background:#acebda}nav a.active{background:#093840;color:white}nav a.active b{color:#61e5c4}nav b{font: bold 15px monospace}
+input{border:1px solid #c9dbdc}section{margin:0 0 16px;padding:28px 32px;border:1px solid #dfe8e8;overflow-wrap:anywhere}
+h2{font-size:clamp(23px,3vw,30px);letter-spacing:-.025em}h3{margin:22px 0 6px}p:last-child{margin-bottom:0}
+pre{background:#092e37;color:#d9f8ef;font:14px/1.55 monospace;tab-size:2}
+button{font-size:14px;font-weight:600}aside{font-size:15px;margin:15px 0 0}article>div{margin:0 0 16px;display:flex;gap:6px;flex-wrap:wrap}
+article>div a{font-size:14px;text-decoration:none;padding:6px 11px;background:white;border-radius:24px}
+label{display:block}input[type=checkbox]{width:auto;margin:8px;accent-color:teal}
+.box{padding:18px;background:#eef6f5;border-radius:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.box b{grid-column:1/-1}td,th{overflow-wrap:anywhere}code{color:#006e69;font-size:1em}
+footer{color:#425e68}nav small{display:block;padding:8px}#none{padding:24px}
+@media(max-width:800px){header svg{display:none}header,section{padding:19px}body{padding:0 10px}main{display:block}nav{position:static;margin-bottom:12px}nav a{display:inline-flex;font-size:14px;padding:7px;gap:5px;margin:1px}nav small{display:none}header{margin-bottom:8px}input{margin-bottom:6px}table{font-size:13px}pre{font-size:13px}}
+@media print{main,article[hidden],section[hidden]{display:block}article>div,header svg{display:none}h1,pre{color:black}pre{font-size:10pt}section{break-inside:auto}}
+</style>
+<header><div><small>ВсОШ　 /　 Робототехника　 •　 2026–27</small><h1>Практика на роботе</h1>5 вебинаров ROBO MASTER　·　Arduino-Pico　·　8 скетчей</div>
+<svg viewBox="0 0 250 116" fill="none" stroke="#6de5c6" stroke-width="2" aria-hidden="true"><path d="M0 58H250M125 0V116" stroke-dasharray="4 5" opacity=".5"/><rect x="76" y="13" width="98" height="90" rx="20" fill="#133f49"/><rect x="98" y="33" width="54" height="50" rx="6"/><path d="M125 48v22m-10-12 10-10 10 10M107 13V5h9v8m18 0V5h9v8M92 93h66"/>
+<g id="wheel"><rect x="54" y="30" width="22" height="56" rx="5" fill="#0c343e"/><path d="M54 40h22m-22 9h22m-22 9h22m-22 9h22m-22 9h22"/></g><use href="#wheel" x="120"/><path d="M34 88V19l-7 9m7-9 7 9M216 88V19l-7 9m7-9 7 9" stroke="#ffc460"/></svg></header>
+<main><nav><input type="search" id="q" placeholder="Поиск по 5 урокам" aria-label="Поиск по всем урокам"><small>Вебинары</small><a href="#v1"><b>01</b>Практический тур</a><a href="#v2"><b>02</b>Плата и датчики</a><a href="#v3"><b>03</b>Моторы и энкодеры</a><a href="#v4"><b>04</b>Дистанция</a><a href="#v5"><b>05</b>Повороты и ПД</a><small>Справочник</small><a href="#v6"><b>↗</b>Все подключения</a></nav><div><div id="none" hidden>Ничего не найдено. Попробуй X8, GP2 или MoveSync.</div><article id="v1"><div></div><section><small>01　/　31:49　·　02:10 – 05:10</small><h2>Как устроен практический тур</h2><p>На практике ты получаешь мобильного робота, проверяешь оборудование, пишешь автономную программу и рисуешь электрическую схему. Собственный заранее собранный робот относится к проектному туру.</p>
+<table><tr><th>Формат по вебинару</th><th>Что запомнить</th></tr><tr><td>9–11 классы</td><td>Индивидуальная работа на RP2040 или RP2350</td></tr><tr><td>150 + 60 минут</td><td>Основная работа и доработка между попытками</td></tr><tr><td>2 попытки</td><td>За практический тур до 35 баллов</td></tr></table>
+<p>Это изложение лектора. Перед олимпиадой сверь условия своего этапа. Линии, метки, препятствия и вывод ответа на OLED в 14:10 обсуждают как прогноз.</p>
+<h3>Как пользоваться конспектом</h3><p>Начни с <a href="#v6">сверки платы</a>. Для проверки кнопки и датчиков открой №2, для колёс — №3. В №4 и №5 разобраны заезды на другой распиновке. Время над разделом поможет найти слайд в записи.</p></section><section><small>11:10 · 20:10 · 23:10</small><h2>Репетиция на 150 минут</h2><p>Поставь таймер и отмечай выполненные пункты. Отметки действуют до перезагрузки страницы.</p>
+<label><input type=checkbox>0–20 мин · Сверить питание, GPIO, кнопку старта и показания датчиков.</label>
+<label><input type=checkbox>20–65 мин · Проверить направление колёс, тики, пороги линии и дальномер.</label>
+<label><input type=checkbox>65–130 мин · Собрать маршрут, протестировать на поле и изменить стартовую позицию.</label>
+<label><input type=checkbox>130–150 мин · Нарисовать схему с питанием и сигналами, сохранить рабочий код.</label>
+<p>После первой попытки запиши, где именно потеряны баллы. За 60 минут исправь наиболее дорогую ошибку и повтори весь маршрут с исходной позиции.</p></section><section><small>17:10 · 18:10 · 21:30</small><h2>Две задачи для тренировки</h2><h3>Точность движения</h3><p>Проедь 50 см по времени, затем по энкодерам. Отметь одну точку на корпусе и измерь отклонение от 500 мм в обоих случаях. Повтори с грузом. Проверь поворот на 90° и обратный поворот. Сравни разброс результатов.</p>
+<h3>Инспектор склада</h3><p>Разметь 4–6 зон и случайно положи в каждую 0, 1 или 2 предмета. При въезде в зону получи несколько показаний дальномера. По заранее измеренным диапазонам определи класс и запиши его в <code>zone[i]</code>. Если значение равно 1, увеличь число одиночных объектов. Выведи итог на OLED или светодиодами.</p><p>Проверь, что одна широкая метка не увеличивает индекс несколько раз. Считай вход на метку один раз и разрешай следующий подсчёт только после выхода.</p></section></article><article id="v2"><div></div><section id="power"><small>02 / БУБА 5.2.1G · Pico 2 · 44:16<br>02:00 · 06:10 · 14:30 · 18:40</small><h2>Сначала проверь питание</h2>
+<p>Осмотри провода и полярность при отключённом питании. Сверь маркировку со своей ревизией платы. Для измерения постоянного напряжения поставь чёрный щуп в COM, красный в VΩ, выбери V⎓. Чёрный щуп держи на X13 (GND), красным касайся одной контрольной точки.</p>
+<table><tr><th>Точка</th><th>Что ожидается</th><th>Что проверить при сбое</th></tr>
+<tr><td>X3.1, выход FU1</td><td>Напряжение АКБ</td><td>Если робот не включается, проверь АКБ, разъём и предохранитель.</td></tr>
+<tr><td>X20</td><td>5 В</td><td>Преобразователь A2. Если молчат сервоприводы, проверь также питание на X11 и X12.</td></tr>
+<tr><td>X7, X14</td><td>3,3 В</td><td>Если Pico работает, а датчики нет, проверь стабилизаторы DA1 и DA2.</td></tr>
+<tr><td>X1.5, X2.5</td><td>3,3 В</td><td>При сбое энкодеров проверь также землю и сигнальные провода.</td></tr>
+<tr><td>Pico 2, контакт 39</td><td>VSYS около 4,5–5 В при штатном питании 5 В</td><td>Если работает только от USB, проверь источник питания и цепь до VSYS.</td></tr></table>
+<p>Если робот перезагружается при старте моторов, сравни напряжение на аккумуляторе, X20 и VSYS в покое и под нагрузкой. Краткую просадку мультиметр может пропустить.</p>
+<aside>Меняй подключения при снятом питании, включая USB. Прозванивай только обесточенную цепь. Амперметр включают в разрыв цепи. Подключение в режиме тока поперёк источника вызовет короткое замыкание.</aside></section>
+<section id="ide"><small>34:20 · 35:00</small><h2>Как запустить тест</h2>
+<p>В Arduino IDE 2 установи ядро Arduino-Pico от Earle F. Philhower, выбери Raspberry Pi Pico 2 и USB-кабель с передачей данных. Для первой прошивки удерживай BOOTSEL при подключении USB, затем отпусти. Выбери порт, проверь сборку и загрузи один скетч. Для текстового вывода открой монитор порта на 115200.</p>
+<p><b>Нумерация.</b> В коде 12 означает GP12. Числа рядом с разъёмами X относятся к основной плате. Обозначения контактов Pico можно сверить с <a href="https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008301-DS-1-Pico-2-Pinout.pdf">распиновкой производителя</a>.</p>
+<aside>Для Arduino Uno R3 нужна адаптация. Например, у неё нет встроенного режима INPUT_PULLDOWN, а обычный analogRead возвращает 0–1023. Не переноси на неё номера GP и пороги из урока.</aside></section>
+<section id="sb"><small>35:40 · ТЕСТ 01</small><h2>Кнопка запуска SB1</h2>
+<p>Встроенная кнопка подключена к GP12. <code>INPUT_PULLDOWN</code> удерживает вход в нуле при отпущенной кнопке. <code>digitalRead</code> считывает состояние каждые 100 мс благодаря задержке в цикле.</p>
+<pre data-name="ButtonSB1">const int BUTTON = 12;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(BUTTON, INPUT_PULLDOWN);
+}
+
+void loop() {
+  Serial.println(digitalRead(BUTTON));
+  delay(100);
+}</pre>
+<b>Результат</b> · Отпустил → 0, нажал → 1. Если значение постоянно, проверь номер GPIO, кнопку и общую землю.</section>
+<section id="pwm"><small>36:20 · 37:00 · 39:29 · ТЕСТ 02</small><h2>ШИМ на X11, GP20</h2>
+<aside>Сначала отключи сервопривод от X11. Этот тест предназначен для измерения сигнала. Для управления положением сервопривода нужен другой режим.</aside>
+<pre data-name="PulseGP20">const int PWM_PIN = 20;
+
+void setup() {
+  pinMode(PWM_PIN, OUTPUT);
+  analogWriteFreq(1000);  // частота в Гц
+  analogWriteRange(255);  // верхняя граница
+  analogWrite(PWM_PIN, 128);
+}
+
+void loop() {}</pre>
+<p>Выход продолжает выдавать импульсы после настройки. Заполнение 128/255 ≈ 50%. За период 1 мс высокий уровень держится примерно 0,5 мс. Это можно проверить осциллографом или логическим анализатором относительно GND.</p>
+<p>Так регулируют яркость светодиода или скорость мотора через драйвер. У сервопривода положение обычно задаёт длительность импульса, например 1–2 мс при 50 Гц. Уточни параметры своей модели.</p></section>
+<section id="bus"><small>39:40 · 40:20 · ТЕСТ 03</small><h2>Поиск устройств I²C</h2>
+<p>Дисплей OLED A3 и внешний датчик на X8 используют общие линии. Проверь нумерацию на разъёме. Подтяжки SDA и SCL должны идти к 3,3 В.</p>
+<table><tr><th>X8</th><th>Назначение</th><th>Подключение модуля</th></tr><tr><td>1</td><td>3,3 В</td><td>VCC совместимого модуля</td></tr><tr><td>2</td><td>Земля</td><td>GND</td></tr><tr><td>3</td><td>GP5 · тактирование</td><td>SCL</td></tr><tr><td>4</td><td>GP4 · данные</td><td>SDA</td></tr></table>
+<pre data-name="ScanI2C">#include &lt;Wire.h&gt;
+
+void setup() {
+  Serial.begin(115200);
+  Wire.setSDA(4);
+  Wire.setSCL(5);
+  Wire.begin();
+  Wire.setClock(100000);
+}
+
+void loop() {
+  Serial.println("Scan");
+  for (int a = 8; a &lt; 120; ++a) {
+    Wire.beginTransmission(a);
+    if (Wire.endTransmission() == 0) {
+      Serial.print("0x");
+      Serial.println(a, HEX);
+    }
+  }
+  delay(2000);
+}</pre>
+<p><code>Wire.begin()</code> запускает шину, <code>setClock</code> задаёт 100 кГц. Контроллер перебирает адреса 0x08–0x77. Нулевой код возврата означает, что устройство подтвердило адрес. У OLED часто встречается 0x3C или 0x3D.</p>
+<p><b>Как узнать адрес датчика.</b> Запиши список без него, обесточь плату, подключи модуль и повтори сканирование. Новый адрес принадлежит модулю. Если видишь только Scan, проверь питание, SDA/SCL, подтяжки и режим интерфейса. Два устройства с одинаковым адресом сканер не различит.</p></section>
+<section id="adc"><small>40:30 · 41:40 · 42:40 · ТЕСТ 04</small><h2>Два аналоговых датчика линии</h2>
+<p>Для модуля TCRT5000 с поддержкой 3,3 В подключи VCC к X7, GND к X10, выход AO каждого модуля к своему контакту X6. Выход DO выдаёт только два состояния.</p>
+<table><tr><th>X6</th><th>В программе</th><th>В тесте</th></tr><tr><td>GP26</td><td>A0</td><td>Левый</td></tr><tr><td>GP27</td><td>A1</td><td>Правый</td></tr><tr><td>GP28</td><td>A2</td><td>Свободный канал</td></tr></table>
+<p>Для дальномера Sharp GP2Y0A21 на слайде указано питание 5 В от X20, земля X10 или X13. Перед подключением AO к X6 проверь весь диапазон сигнала. Если он выходит за 0–3,3 В, потребуется согласование уровней.</p>
+<pre data-name="LineADC">void setup() {
+  Serial.begin(115200);
+  analogReadResolution(12);
+}
+
+void loop() {
+  int left = analogRead(A0);
+  int right = analogRead(A1);
+  Serial.print(left);
+  Serial.print("\t");
+  Serial.println(right);
+  delay(50);
+}</pre>
+<p><code>analogReadResolution(12)</code> задаёт 4096 уровней от 0 до 4095. Табуляция разделяет две кривые в Serial Plotter. Проведи над чёрной линией сначала левый датчик, затем правый. Если меняется одна кривая, проверь AO, выбранный канал и высоту второго модуля.</p>
+<h3>Калибровка</h3><p>Запиши показания каждого датчика на белом и чёрном при рабочей высоте. Введи их ниже. Начальные значения взяты из примера урока.</p>
+<div style="background:#eff4f6;padding:14px;border-radius:10px"><label>Белое<input id="w" type="number" min="0" max="4095" value="3200"></label><label>Чёрное<input id="b" type="number" min="0" max="4095" value="850"></label><b id="out"></b></div>
+<p>Повтори расчёт отдельно для второго модуля. Если диапазоны на двух поверхностях пересекаются, проверь высоту и освещение. Сравни показания при выключенных и работающих моторах, чтобы заметить помехи.</p></section>
+</article><article id="v3"><div></div><section><small>03　/　41:22　·　03:00 – 22:00</small><h2>Как управлять коллекторным мотором</h2><p>Щётки и коллектор переключают ток в обмотках ротора. Редуктор снижает обороты и увеличивает момент. Если шестерня с 12 зубьями вращает шестерню с 36, получаем отношение 3 к 1. Из 6000 об/мин получается 2000.</p><p>При росте нагрузки увеличивается ток. Силу для мотора даёт драйвер, GPIO задаёт команды. Н-мост меняет направление тока, а ШИМ регулирует долю времени включения. При 1 кГц период равен 1 мс. Команда 100 из 255 даёт около 39% заполнения.</p></section><section><small>22:35 · 23:30</small><h2>Разъёмы X1 и X2</h2><table><tr><th>Контакт</th><th>X1 · мотор 1</th><th>X2 · мотор 2</th></tr><tr><td>1</td><td>OUT1 DD1</td><td>OUT1 DD2</td></tr><tr><td>2</td><td>GND</td><td>GND</td></tr><tr><td>3 · B</td><td>GP3</td><td>GP7</td></tr><tr><td>4 · A</td><td>GP2</td><td>GP6</td></tr><tr><td>5</td><td>3,3 В энкодера</td><td>3,3 В энкодера</td></tr><tr><td>6</td><td>OUT2 DD1</td><td>OUT2 DD2</td></tr></table><p>Входы IN1/IN2 драйверов идут к GP10/GP11 и GP14/GP15 соответственно. У кабеля два силовых провода и четыре провода энкодера. Сверяй номера контактов по плате. Цвета могут отличаться.</p><aside>В №4–5 другая схема. Здесь GP2 и GP3 работают как входы энкодера. Не запускай на этой разводке код движения из следующих уроков.</aside></section><section><small>24:20 · 26:00 · 27:00</small><h2>Первый запуск и функция motor()</h2><p>Подними колёса. Скетч №3 запускает первый мотор на секунду после сброса. Для второго замени пару 10, 11 в вызовах на 14, 15. Положительное и отрицательное значения меняют местами активный вход. Ноль снимает ШИМ с обоих входов. Режим остановки зависит от драйвера.</p><pre data-name="MotorTest03">void motor(int a, int b, int pwm) {
+  pwm = constrain(pwm, -255, 255);
+  if (pwm &gt; 0) {
+    analogWrite(b, 0);
+    analogWrite(a, pwm);
+  } else {
+    analogWrite(a, 0);
+    analogWrite(b, -pwm);
+  }
+}
+void setup() {
+  analogWriteFreq(1000);
+  analogWriteRange(255);
+  for (int p = 10; p &lt;= 15; p++) {
+    if (p == 12 || p == 13) continue;
+    pinMode(p, OUTPUT);
+    digitalWrite(p, LOW);
+  }
+  delay(1500);
+  motor(10, 11, 100);
+  delay(1000);
+  motor(10, 11, 0);
+}
+void loop() {}</pre></section><section><small>29:20 · 31:00 · 33:20 · 34:20 · 35:05</small><h2>Энкодер и прерывания</h2><p>Поверни первое колесо рукой. При фронте A обработчик <code>onA()</code> смотрит на B. В одном направлении счётчик растёт, в другом уменьшается. Знак проверь на своём роботе. На логическом анализаторе подключай A к CH0, B к CH1 и общую землю к GND. Силовые выходы мотора к анализатору не подключай.</p><pre data-name="Encoder03">const int pinA = 2, pinB = 3;
+volatile long ticks = 0;
+void onA() {
+  ticks += digitalRead(pinB) ? -1 : 1;
+}
+long readTicks() {
+  noInterrupts();
+  long value = ticks;
+  interrupts();
+  return value;
+}
+void setup() {
+  Serial.begin(115200);
+  pinMode(pinA, INPUT_PULLUP);
+  pinMode(pinB, INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(pinA), onA, RISING);
+}
+void loop() {
+  Serial.println(readTicks());
+  delay(100);
+}</pre><p><code>volatile</code> сообщает, что переменная меняется в обработчике. В <code>readTicks()</code> прерывания выключаются только на время копирования. Печать идёт после их включения.</p><p>×1 считает фронты A (RISING), ×2 — оба перехода A (CHANGE), ×4 — все переходы A и B. Для ×2 нужно учитывать состояние обоих каналов при определении знака. Простая замена RISING на CHANGE в этом скетче нарушит подсчёт.</p><h3>36:50 · Скорость и путь</h3><p>Пусть N = 330 тиков на оборот колеса, D = 65 мм. За 0,2 с набралось 33 тика. Тогда обороты в минуту равны 60 × 33 / (330 × 0,2) = 30. Путь колеса равен π × 65 × 33 / 330 ≈ 20,4 мм. При проскальзывании корпус пройдёт меньше.</p></section></article><article id="v4"><div></div><section><small>04　/　40:29　·　02:50 · 06:15 · 13:05</small><h2>Как робот узнаёт, что проехал 50 см</h2><aside>Схема №4–5 с драйвером TA6586. Левый мотор MA1/MA2 — GP2/GP3, правый MB1/MB2 — GP5/GP4 именно в этом порядке. Левый энкодер — GP6, правый — GP7. Сверь со схемой платы перед прошивкой.</aside>
+<h3>От запуска до одного оборота</h3><ol><li><code>motors(70)</code> подаёт примерно 27% ШИМ. Подними колёса и проверь, что оба крутятся вперёд.</li><li><code>countL()</code> и <code>countR()</code> увеличивают отдельные счётчики. Выведи значения через Serial. Прокрути каждое колесо отдельно и проверь соответствующую колонку.</li><li>Первый опыт ограничен 900 тиками или 10 секундами. Если сработало ограничение времени, проверь сигналы энкодеров.</li><li>Поставь метку и измерь число тиков за полный оборот. Для точности сделай пять оборотов и раздели итог на пять. Сохрани режим CHANGE.</li></ol></section><section><small>19:55 · 22:20 · 24:40</small><h2>Из миллиметров в тики</h2><p>За оборот колесо проходит πD. Раздели эту длину на число тиков N, чтобы узнать цену одного тика. Цель в тиках равна S × N / (πD). При диаметре 44 мм и 400 тиках на оборот путь в 500 мм занимает около 3,62 оборота.</p>
+<div class="box"><label>Диаметр, мм<input type=number id="diam" value=44></label><label>Тиков за оборот<input type=number id="ticks" value=400></label><label>Путь, мм<input type=number id="path" value=500></label><b id="dist"></b></div>
+<p>Совмести метку корпуса с нулём рулетки и сравни фактический путь с монитором порта. Если расчёт верный, а робот уезжает дальше, проверь выбег. Если погрешность растёт пропорционально пути, уточни диаметр и число тиков за оборот.</p></section><section><small>27:00 · 27:40 · 28:40 · 30:10</small><h2>MoveMotors(speed, mm)</h2><p>Вызов <code>MoveMotors(155, 260)</code> задаёт 260 мм. Для 50 см укажи 500. Функция <code>distance()</code> переводит тики левого колеса в миллиметры. Правое колесо здесь служит для диагностики. Средняя скорость равна изменению пути за интервал, делённому на его длительность. При 105 тиках за 0,5 с получится около 73 мм/с.</p><aside>Скетч стартует через 3 с после сброса. Для первого запуска подними колёса. В записи показан обратный импульс на 32 мс. В адаптации оба выхода обнуляются, поэтому выбег может отличаться. Добавлены ограничения по времени и контроль обоих счётчиков. Калькуляторы не меняют код файла.</aside><pre data-name="Distance04">// Только распиновка уроков 4 и 5. Проверь до загрузки!
+const int MA1=2, MA2=3, MB1=5, MB2=4;
+const int encL=6, encR=7;
+volatile long counterL=0, counterR=0;
+long L=0, R=0;
+void countL(){ ++counterL; }
+void countR(){ ++counterR; }
+void snapshot(){
+  noInterrupts();
+  L=counterL; R=counterR;
+  interrupts();
+}
+void resetTicks(){
+  noInterrupts();
+  counterL=counterR=0;
+  interrupts();
+}
+void drive(int a,int b,int pwm){
+  pwm=constrain(pwm,-255,255);
+  if(pwm&gt;=0){
+    analogWrite(b,0); analogWrite(a,pwm);
+  } else {
+    analogWrite(a,0); analogWrite(b,-pwm);
+  }
+}
+void setSpeed(int left,int right){
+  drive(MA1,MA2,left);
+  drive(MB1,MB2,right);
+}
+void initRobot(){
+  Serial.begin(115200);
+  analogWriteRange(255);
+  for(int p=2;p&lt;=5;p++){
+    pinMode(p,OUTPUT);
+    digitalWrite(p,LOW);
+  }
+  pinMode(encL,INPUT_PULLUP);
+  pinMode(encR,INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(encL),countL,CHANGE);
+  attachInterrupt(digitalPinToInterrupt(encR),countR,CHANGE);
+  delay(3000); // после сброса робот стартует сам
+}
+
+const float diameter=44.0, ticksPerTurn=400.0;
+float distance(){
+  return L * PI * diameter / ticksPerTurn;
+}
+bool MoveMotors(int speed,int mm){
+  if(speed&lt;=0 || mm&lt;=0) return false;
+  resetTicks();
+  unsigned long start=millis(), tL=start, tR=start;
+  long oldL=0,oldR=0;
+  setSpeed(speed,speed);
+  bool ok=false;
+  while(true){
+    snapshot();
+    unsigned long now=millis();
+    if(distance()&gt;=mm){ok=true; break;}
+    if(L!=oldL){ oldL=L; tL=now; }
+    if(R!=oldR){ oldR=R; tR=now; }
+    if(now-start&gt;=10000 || (now-tL&gt;500) ||
+       (now-tR&gt;500)) break;
+    delay(1);
+  }
+  setSpeed(0,0);
+  Serial.print(L); Serial.print(&quot; / &quot;); Serial.println(R);
+  Serial.println(distance());
+  return ok;
+}
+void setup(){
+  initRobot();
+  if(!MoveMotors(155,500)) Serial.println(&quot;STOP: check encoders&quot;);
+}
+void loop(){}</pre></section></article><article id="v5"><div></div><section><small>05　/　38:17　·　01:40 · 08:20 · 11:40 · 15:00 · 18:20</small><h2>Как научить робота ехать ровно</h2><p>Дай обоим моторам 75, проедь 1600 средних тиков и вернись с командой −75. Даже при равном ШИМ колёса могут пройти разные пути. Сравни счётчики L и R. В этой схеме оба растут независимо от направления.</p>
+<table><tr><th>Правило</th><th>Пример</th></tr><tr><td>Ошибка e = L − R</td><td>90 − 75 = 15. Левое колесо впереди.</td></tr><tr><td>Поправка u = e</td><td>Левому 75 − 15 = 60, правому 75 + 15 = 90.</td></tr><tr><td>П-регулятор</td><td>u = Kp × e. При Kp = 0,92 и e = 25 получим 23.</td></tr><tr><td>ПД-регулятор</td><td>Добавь Kd × (e − eпред). При Kd = 0,2 рост с 5 до 10 даст +1, спад с 15 до 10 даст −1.</td></tr></table><p>Если робот раскачивается, снизь Kp. Д-составляющая зависит от частоты пересчёта. В примере ниже шаг около 10 мс. Подбирай коэффициенты на своей платформе.</p></section><section><small>21:40 · 25:00 · 27:00 · 29:40</small><h2>Прямая и поворот на 90°</h2><p><code>MoveStraight(75, 1600)</code> едет вперёд. Для возврата на половину пути вызови <code>MoveStraight(-75, 800)</code>. Знак задаёт направление, второй аргумент — среднее количество тиков.</p><p>Для поворота на месте подай +75 и −75. В опыте по времени моторы работают 400 мс. В примере по энкодерам порог равен 370, а на слайде калибровки предложено начать с 390 тиков. Выставь робота по линии и измерь реальный угол. Новый порог ≈ старый × нужный угол / измеренный угол.</p>
+<div class="box"><label>Порог, тики<input type=number id="limit" value=390></label><label>Получилось, °<input type=number id="angle" value=85></label><label>Нужно, °<input type=number id="goal" value=90></label><b id="turn"></b></div><p>Повтори опыт несколько раз с одного старта, при той же скорости и на том же покрытии. Для поворота в другую сторону поменяй знаки команд.</p></section><section><small>32:20 · 35:00 · 37:40</small><h2>MoveSync() и движение по дуге</h2><p>Для дуги нужно сохранять отношение путей. Пусть a и b — модули команд. Тогда <code>e = (L × b − R × a) / max(a, b)</code>. При командах 75 и 45 и показаниях 150 и 90 оба произведения равны 6750. Ошибка нулевая, хотя колёса прошли разный путь.</p>
+<table><tr><th>Вызов</th><th>Результат при правильном направлении моторов</th></tr><tr><td>MoveSync(75,75,800)</td><td>Прямая</td></tr><tr><td>MoveSync(75,45,800)</td><td>Дуга вправо</td></tr><tr><td>MoveSync(75,-75,370)</td><td>Разворот на месте вправо на калибруемый угол</td></tr><tr><td>MoveSync(0,75,400)</td><td>Вокруг неподвижного левого колеса. Правое наберёт около 800 тиков.</td></tr></table>
+<aside>Распиновка №4–5. Автостарт через 3 с. В setup() оставлена одна прямая. Замени вызов для другого манёвра. Сначала проверь на поднятых колёсах. При остановке счётчика или превышении времени функция вернёт false.</aside><pre data-name="Sync05">// Только распиновка уроков 4 и 5. Проверь до загрузки!
+const int MA1=2, MA2=3, MB1=5, MB2=4;
+const int encL=6, encR=7;
+volatile long counterL=0, counterR=0;
+long L=0, R=0;
+void countL(){ ++counterL; }
+void countR(){ ++counterR; }
+void snapshot(){
+  noInterrupts();
+  L=counterL; R=counterR;
+  interrupts();
+}
+void resetTicks(){
+  noInterrupts();
+  counterL=counterR=0;
+  interrupts();
+}
+void drive(int a,int b,int pwm){
+  pwm=constrain(pwm,-255,255);
+  if(pwm&gt;=0){
+    analogWrite(b,0); analogWrite(a,pwm);
+  } else {
+    analogWrite(a,0); analogWrite(b,-pwm);
+  }
+}
+void setSpeed(int left,int right){
+  drive(MA1,MA2,left);
+  drive(MB1,MB2,right);
+}
+void initRobot(){
+  Serial.begin(115200);
+  analogWriteRange(255);
+  for(int p=2;p&lt;=5;p++){
+    pinMode(p,OUTPUT);
+    digitalWrite(p,LOW);
+  }
+  pinMode(encL,INPUT_PULLUP);
+  pinMode(encR,INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(encL),countL,CHANGE);
+  attachInterrupt(digitalPinToInterrupt(encR),countR,CHANGE);
+  delay(3000); // после сброса робот стартует сам
+}
+
+bool MoveSync(int spL,int spR,long enc){
+  spL=constrain(spL,-255,255);
+  spR=constrain(spR,-255,255);
+  int a=abs(spL), b=abs(spR);
+  if(enc&lt;=0 || (!a &amp;&amp; !b)) return false;
+  const float kp=0.92f, kd=0.2f;
+  float prev=0;
+  resetTicks();
+  unsigned long start=millis(), tL=start, tR=start;
+  long oldL=0,oldR=0;
+  bool ok=false;
+  while(true){
+    snapshot();
+    unsigned long now=millis();
+    if((L+R)/2&gt;=enc){ok=true; break;}
+    if(L!=oldL){ oldL=L; tL=now; }
+    if(R!=oldR){ oldR=R; tR=now; }
+    if(now-start&gt;=10000 || (a &amp;&amp; now-tL&gt;500) ||
+       (b &amp;&amp; now-tR&gt;500)) break;
+    float err=(L*(float)b-R*(float)a)/max(a,b);
+    int u=round(kp*err+kd*(err-prev));
+    prev=err;
+    int left=a ? constrain(a-u,0,255) : 0;
+    int right=b ? constrain(b+u,0,255) : 0;
+    setSpeed(spL&lt;0 ? -left:left, spR&lt;0 ? -right:right);
+    delay(10);
+  }
+  setSpeed(0,0);
+  return ok;
+}
+bool MoveStraight(int speed,long enc){
+  return MoveSync(speed,speed,enc);
+}
+void setup(){
+  initRobot();
+  if(!MoveStraight(75,800)) Serial.println(&quot;STOP: check encoders&quot;);
+}
+void loop(){}</pre></section></article><article id="v6"><div></div><section><small>06　/　Сводная таблица · 02–05</small><h2>Что куда подключать</h2><aside>Сначала найди на схеме своей платы входы драйвера. GP2–GP5 в двух наборах примеров выполняют разные функции. Меняй проводку с отключёнными аккумулятором и USB.</aside>
+<table><tr><th>Узел</th><th>№2–3 · БУБА</th><th>№4–5 · по скетчам</th></tr>
+<tr><td>Мотор 1 / левый</td><td>GP10, GP11 → драйвер → X1</td><td>GP2, GP3 → TA6586</td></tr>
+<tr><td>Мотор 2 / правый</td><td>GP14, GP15 → драйвер → X2</td><td>GP5, GP4 → TA6586</td></tr>
+<tr><td>Энкодер 1</td><td>GP2, GP3</td><td>GP6</td></tr><tr><td>Энкодер 2</td><td>GP6, GP7</td><td>GP7</td></tr>
+<tr><td>Кнопка SB1</td><td>GP12</td><td>—</td></tr><tr><td>OLED / X8</td><td>GP4 SDA, GP5 SCL</td><td>—</td></tr><tr><td>X6 · аналоговые входы</td><td>GP26–28 / A0–A2</td><td>—</td></tr><tr><td>X11 · сигнал</td><td>GP20</td><td>—</td></tr><tr><td>Питание</td><td>X7, X14 — 3,3 В<br>X20 — 5 В<br>X10, X13 — GND</td><td>—</td></tr></table><p>Прочерк означает, что эти подключения не указаны в разобранных примерах №4–5. Для датчиков открой <a href="#v2">№2</a>, для шестиконтактного кабеля — <a href="#v3">№3</a>.</p></section></article><footer>По слайдам и демонстрациям вебинаров №1–5 ROBO MASTER. Таймкоды указывают на кадры в записях. Скетчи адаптированы для отдельных запусков, на роботе не испытаны. Расчёты и подсказки для отладки дополняют материал занятий.</footer></div></main><script>
+
+const el=id=>document.getElementById(id);
+function calc(){let [w,b]=['w','b'].map(id=>el(id).valueAsNumber);el('out').textContent=![w,b].every(v=>Number.isInteger(v)&&v>=0&&v<=4095)?'Введи целые числа от 0 до 4095':w==b?'Значения совпали. Проверь датчик.':'Порог = ('+w+' + '+b+') / 2 = '+(w+b)/2+'. Чёрное при значении '+(b<w?'ниже':'выше')+' порога.'}
+el('w').oninput=el('b').oninput=calc;calc();
+
+function compute(ids,out,fn){
+ const fields=ids.split(' ').map(el);
+ const run=()=>{let v=fields.map(f=>f.valueAsNumber);el(out).textContent=v.every(n=>n>0&&isFinite(n))?fn(...v):'Введи положительные значения'};
+ fields.forEach(f=>f.oninput=run);run()
+}
+compute('diam ticks path','dist',(d,n,s)=> (Math.PI*d/n).toFixed(4)+' мм/тик　·　'+(s/(Math.PI*d)).toFixed(2)+' об.　·　Порог '+Math.ceil(s*n/(Math.PI*d))+' тиков')
+compute('limit angle goal','turn',(n,a,g)=>'Попробуй порог '+Math.round(n*g/a)+' тиков')
+const all=sel=>[...document.querySelectorAll(sel)];
+for(let a of all('article')){
+ let links=a.firstElementChild;
+ a.querySelectorAll('section').forEach((s,i)=>{
+ s.id=a.id+'-'+i;
+ let link=document.createElement('a'); link.href='#'+s.id; link.textContent=s.querySelector('h2').textContent;
+ if(a.id!='v6')links.append(link);
+ s.querySelector('small').prepend(a.id=='v6'?'':'№'+a.id.slice(1)+'　·　');
+ })
+}
+function render(){
+ let id=location.hash.slice(1).split('-')[0];
+ if(!/^v[1-6]$/.test(id))id='v1';
+ let term=el('q').value.trim().toLowerCase(), count=0;
+ for(let a of all('article')){
+ a.firstElementChild.hidden=!!term;
+ a.firstElementChild.style.display=term?'none':'flex';
+ let found=false;
+ for(let s of a.querySelectorAll('section')){
+ s.hidden=term?!s.textContent.toLowerCase().includes(term):a.id!=id;
+ if(!s.hidden){count++;found=true}
+ }
+ a.hidden=!found;
+ }
+ el('none').hidden=!!count;
+ all('nav a').forEach(a=>a.classList.toggle('active',!term&&a.hash=='#'+id))
+}
+function go(){
+ el('q').value='';render();
+ let target=el(location.hash.slice(1));
+ if(target?.tagName=='SECTION')target.scrollIntoView();
+ else window.scrollTo(0,0)
+}
+window.onhashchange=go;el('q').oninput=()=>{render();window.scrollTo(0,0)};
+all('a[href^="#"]').forEach(a=>a.onclick=()=>{if(a.hash==location.hash)go()});
+go();
+for(const p of document.querySelectorAll('pre')){
+
+for(const label of ['Копировать','Скачать .ino']){let btn=document.createElement('button');btn.textContent=label;p.before(btn);btn.onclick=async()=>{if(label.startsWith('К')){try{await navigator.clipboard.writeText(p.textContent);btn.textContent='Скопировано'}catch{getSelection().selectAllChildren(p);btn.textContent='Нажми Ctrl+C'}}else{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([p.textContent],{type:'text/plain'}));a.download=p.dataset.name+'.ino';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}}}}
+</script></html>
