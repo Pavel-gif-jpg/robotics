@@ -1,0 +1,1279 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1519"><meta name="apple-mobile-web-app-title" content="ВсОШ"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon192.png"><link rel="icon" href="./icon192.png"><meta name="apple-mobile-web-app-capable" content="yes"><title>Практикум ВсОШ · Вебинары 01–12</title><script>try{document.documentElement.classList.toggle('night',localStorage.getItem('robotics-night')==='true')}catch{}</script>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:900px;background:#eff4f6;color:#102e41;font:17px/1.53 system-ui;padding:16px}header,section{padding:clamp(16px,4vw,36px);background:white;border-radius:20px;margin:12px 0}header,pre{background:#092d40;color:white}h1,h2{line-height:1.15;margin:12px 0}h1{font-size:clamp(28px,5vw,46px)}small,b,a{color:#006e69;font-weight:700}header small{color:#71e4cd}nav{display:flex;flex-wrap:wrap;gap:8px}nav a,button{background:#cdf6ed;color:#064c48;text-decoration:none;padding:7px 12px;border:0;border-radius:9px;cursor:pointer;font:inherit}input{width:100%;padding:12px;border:0;border-radius:8px;font:inherit;margin:8px 0 16px}table{border-collapse:collapse;width:100%;font-size:.92em}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #d4e4e6;vertical-align:top}pre{padding:16px;border-radius:12px;overflow:auto;font:15px/1.55 monospace}aside{background:#fff2d6;padding:14px;border-left:4px solid #ecae39}footer{padding:16px;font-size:14px}code{font-weight:bold}button{margin:0 6px 6px 0}@media print{nav,button,input{display:none}pre{white-space:pre-wrap;color:black}header{color:black}section{break-inside:avoid}}
+
+body{max-width:1220px;background:#edf2f2;font:16px/1.58 system-ui;color:#162f39;padding:0 20px}
+header{margin:0 0 22px;background:#092e37;display:flex;align-items:center;justify-content:space-between;border-radius:0 0 24px 24px;padding:32px 38px;color:#c5e1df}
+h1{color:white;letter-spacing:-.04em}header svg{width:245px}small{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+main{display:grid;grid-template-columns:278px minmax(0,1fr);gap:24px}
+nav{display:block;position:sticky;top:14px;align-self:start}nav a{display:flex;gap:14px;margin:4px 0;padding:13px;font-weight:600;background:transparent;color:#244451;align-items:center}
+nav a:hover,button:hover{background:#acebda}nav a.active{background:#093840;color:white}nav a.active b{color:#61e5c4}nav b{font: bold 15px monospace}
+input{border:1px solid #c9dbdc}section{margin:0 0 16px;padding:28px 32px;border:1px solid #dfe8e8;overflow-wrap:anywhere}
+h2{font-size:clamp(23px,3vw,30px);letter-spacing:-.025em}h3{margin:22px 0 6px}p:last-child{margin-bottom:0}
+pre{background:#092e37;color:#d9f8ef;font:14px/1.55 monospace;tab-size:2}
+button{font-size:14px;font-weight:600}aside{font-size:15px;margin:15px 0 0}article>div{margin:0 0 16px;display:flex;gap:6px;flex-wrap:wrap}
+article>div a{font-size:14px;text-decoration:none;padding:6px 11px;background:white;border-radius:24px}
+label{display:block}input[type=checkbox]{width:auto;margin:8px;accent-color:teal}
+.box{padding:18px;background:#eef6f5;border-radius:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.box b{grid-column:1/-1}td,th{overflow-wrap:anywhere}code{color:#006e69;font-size:1em}
+footer{color:#425e68}nav small{display:block;padding:8px}#none{padding:24px}
+@media(max-width:800px){header svg{display:none}header,section{padding:19px}body{padding:0 10px}main{display:block}nav{position:static;margin-bottom:12px}nav a{display:inline-flex;font-size:14px;padding:7px;gap:5px;margin:1px}nav small{display:none}header{margin-bottom:8px}input{margin-bottom:6px}table{font-size:13px}pre{font-size:13px}}
+@media print{main,article[hidden],section[hidden]{display:block}article>div,header svg{display:none}h1,pre{color:black}pre{font-size:10pt}section{break-inside:auto}}
+
+html{-webkit-text-size-adjust:100%}body{padding-bottom:calc(18px + env(safe-area-inset-bottom))}pre{-webkit-overflow-scrolling:touch}button,nav a{min-height:44px;touch-action:manipulation}
+@media screen and (max-width:800px){
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+nav input{grid-column:1/-1;min-width:0}nav a{background:#fff;font-size:14px;line-height:1.2;padding:8px;margin:0}nav b{font-size:13px}
+header{font-size:14px}header small{font-size:10px}h1{font-size:clamp(23px,6.8vw,33px)}input{font-size:16px;min-width:0}input[type=checkbox]{width:18px;height:18px;vertical-align:middle}
+section{padding:16px}article>div a{padding:9px 12px;font-size:14px}pre{padding:12px}table{table-layout:fixed}button{padding:9px 10px}
+}
+@media screen and (min-width:801px){nav{max-height:calc(100vh - 28px);overflow:auto}nav a{padding:8px 12px}}
+.box input{min-width:0}#fsm button{margin:0}nav a{overflow-wrap:anywhere}
+@media screen{
+:root{--ink:#172044;--accent:#4842ba;--line:#7478af30;--ease:cubic-bezier(.22,.75,.22,1);scroll-padding-top:22px}
+body{max-width:1250px;background:#dce7ff;color:var(--ink);font:16px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;padding:24px 32px 64px}
+.sea{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 87% 2%,#90dbff,transparent 42%),radial-gradient(ellipse at 2% 72%,#acd8ff,transparent 48%),radial-gradient(ellipse at 96% 87%,#c4b8ff,transparent 53%),linear-gradient(125deg,#d9d4ff,#f3f5ff 54%,#b4cef9)}
+.sea svg{animation:swell 18s ease-in-out infinite alternate}
+header,nav,section,article>div a,#none{background:linear-gradient(127deg,#ffffffc9,#ffffff79);border:1px solid #ffffffcf;box-shadow:inset 0 1px 2px #fff, inset 0 -2px 6px #ffffff77,0 12px 40px #45488111,0 2px 5px #535dac0d;-webkit-backdrop-filter:blur(20px) saturate(135%);backdrop-filter:blur(20px) saturate(135%);border-radius:28px}
+header{position:relative;overflow:hidden;padding:38px 44px;background:radial-gradient(ellipse at 78% 92%,#a697fbab,transparent 47%),linear-gradient(110deg,#ffffffbc,#e7e6ff80 50%,#acefff55);margin-bottom:22px}
+.intro{z-index:1}header small{display:flex;align-items:center;gap:10px;font-size:12px;color:#43498b;letter-spacing:.11em}
+i{width:9px;height:9px;border-radius:50%;background:#6663ff;box-shadow:0 0 0 5px #7160ff1a}
+h1{font-size:clamp(34px,4.35vw,61px);letter-spacing:-.055em;color:#151c47;margin:10px 0 20px;line-height:1.08}
+.stats,.stats span{display:flex;align-items:center;gap:8px}.stats span{background:#ffffff80;border:1px solid #fff9;border-radius:50px;padding:6px 13px;color:#333d73;font-size:14px;font-weight:550;white-space:nowrap}
+.stats svg{width:18px;height:18px;stroke:#5955cd;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+header .bot{position:absolute;height:100%;width:40%;right:2%;top:0;display:block;filter:drop-shadow(0 13px 10px #41468d33)}
+.float{animation:hoverbot 5s ease-in-out infinite}.blink{transform-origin:206px 114px;animation:blink 6s infinite}.spark{animation:shine 3s ease-in-out infinite}
+@keyframes hoverbot{50%{transform:translateY(-8px)}}@keyframes swell{to{transform:scale(1.13) translateX(3%)}}@keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}@keyframes shine{50%{opacity:.3}}
+main{grid-template-columns:284px minmax(0,1fr);gap:22px}
+nav{padding:15px;scrollbar-width:thin;scrollbar-color:#7174be44 transparent}
+nav small{padding:12px 12px 6px;color:#525c89;letter-spacing:.13em;font-size:11px}
+nav a,button,article>div a,input{transition:background-color .25s,box-shadow .3s,transform .28s var(--ease),color .25s}
+nav a{font-size:15px;margin:2px 0;padding:9px 12px;gap:12px;border-radius:15px;color:#30385b;min-height:44px;background:transparent}
+nav b{font:600 13px ui-monospace,monospace;color:#59639b}
+nav a.active{background:linear-gradient(120deg,#5652d5,#7363ea 63%,#687df4);box-shadow:inset 0 1px 3px #ffffff9e,0 5px 13px #4343cf38;color:white}
+nav a.active b{color:#fff}nav a.active:after{content:"";margin-left:auto;width:6px;height:6px;background:white;border-radius:100%;box-shadow:0 0 7px white}
+input{border-radius:15px;border:1px solid #fff;background:#ffffffa8;color:var(--ink);box-shadow:inset 0 2px 6px #47519315}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #6c64e4;outline-offset:1px}
+#q{font-size:16px;margin:0;padding:12px 8px 12px 40px;background:#ffffff99 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23576192' stroke-width='2' fill='none'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L21 21'/%3E%3C/svg%3E") no-repeat 14px center/18px}
+#q::placeholder{color:#596385}
+article>div{gap:7px;margin-bottom:14px}article>div:empty{margin:0}article>div a{font-size:13px;font-weight:600;display:flex;align-items:center;padding:10px 15px;line-height:1.35;color:#3d4284;box-shadow:inset 0 1px 1px white,0 4px 12px #4744910a}
+section{padding:30px 34px;margin-bottom:20px;background:linear-gradient(115deg,#ffffffdf,#ffffffa3);color:#293350}
+section small{color:#554fb9;letter-spacing:.05em;font-size:12px;font-variant-numeric:tabular-nums}
+h2,h3{color:var(--ink);letter-spacing:-.035em}h2{font-size:clamp(25px,2.5vw,34px);line-height:1.16}h3{font-size:21px}
+a,b,code{color:var(--accent)}a{text-underline-offset:3px}
+table{border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:17px;overflow:hidden;background:#ffffff60}
+td,th{padding:12px 16px;border-color:var(--line)}tr:last-child td{border:0}th{background:#6762dd13;color:#383a80}td:first-child{font-weight:550}
+button{color:#4038a5;background:#e6e5ff;border:1px solid #fff;border-radius:15px;padding:9px 15px;box-shadow:0 2px 6px #4846ac13}
+aside{background:#ffefd2ac;color:#70420f;border-radius:16px;border:1px solid #e8ad5644;padding:16px}
+.box{background:#8587ea14;border:1px solid #fff;border-radius:20px}pre{background:linear-gradient(140deg,#17203f,#202550);color:#e4f5ff;border-radius:19px;padding:21px;box-shadow:0 6px 18px #17203f22}
+input[type=checkbox]{accent-color:#5851d4;width:18px;height:18px;vertical-align:middle}
+footer{color:#424e72}#menu{display:none}
+@media(hover:hover){nav a:not(.active):hover,article>div a:hover,button:hover{background-color:#fff;transform:translateY(-2px);box-shadow:0 5px 15px #383d9d1c}}
+nav a:active,button:active,article>div a:active{transform:scale(.965)}
+.enter section,.enter article>div{animation:enter .44s var(--ease) backwards}
+.enter section:nth-of-type(2){animation-delay:.06s}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:960px){body{padding:14px}header{padding:28px}main{grid-template-columns:251px minmax(0,1fr);gap:14px}nav{padding:10px}nav a{font-size:14px}header .bot{right:0;width:36%}.stats span{font-size:12px}}
+@media(max-width:800px){
+:root{scroll-padding-top:84px}body{padding:10px 10px 52px}header{padding:22px 18px;margin-bottom:12px;border-radius:23px}
+main{display:block}nav{position:sticky;top:6px;z-index:4;border-radius:22px;margin-bottom:12px;background:#f5f6ffba;max-height:78vh;max-height:78dvh;overflow:auto;grid-template-columns:1fr 1fr;gap:4px;padding:8px}
+nav:not(.open){grid-template-columns:minmax(0,1fr) auto}nav:not(.open) a{display:none}nav #q{grid-column:auto;min-width:0}nav.open #q{grid-column:1/-1;grid-row:1;padding-right:92px}nav.open #menu{grid-column:2;grid-row:1;justify-self:end;z-index:1}
+#menu{display:block;color:white;background:#5753cf;margin:0;padding:8px 14px}nav a{margin:0;padding:7px;gap:6px;font-size:13px}nav a.active:after{display:none}
+section{padding:20px 17px;border-radius:22px}th,td{padding:9px}article>div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 4px;margin-bottom:7px}article>div a{flex:none;padding:11px 14px;min-height:44px}
+pre{padding:14px}h2{font-size:25px}header small{font-size:10px}
+}
+@media(max-width:600px){
+header .bot{width:46%;height:auto;top:5%;right:-3%}h1{font-size:clamp(27px,7.8vw,40px);max-width:61%;margin:12px 0 16px}header small{font-size:9px;letter-spacing:.045em;gap:6px}i{width:6px;height:6px}.stats{gap:5px}.stats span{padding:5px 7px;font-size:clamp(10px,2.7vw,13px);gap:4px}.stats svg{width:14px;height:14px}header{padding:18px 14px}.stats span:last-child svg{display:none}nav.open #q{padding-right:104px}
+}
+@media(max-width:370px){.stats span svg{display:none}.stats span{padding:4px 6px}nav a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+}
+@media print{.sea,#menu,.bot,.stats svg{display:none}}
+@media screen{nav a b{flex:none;white-space:nowrap}}
+
+:root{--scene:none}
+@media screen{
+:root{color-scheme:dark;--ink:#fff;--line:#ffffff23;--accent:#bfeaff;--bounce:cubic-bezier(.24,1.44,.42,1);--glass:linear-gradient(125deg,#d9eaff20,#ffffff06 48%,#abbaff14),#0b142d88;--shade:0 24px 48px -16px #03092166,0 5px 14px #06133722,inset 0 1px 1px #fff5,inset 0 -1px 1px #fff2,inset 1px 0 1px #fff2,inset -1px 0 1px #fff1}
+body{background:#121f3a;color:#fff;padding-top:clamp(20px,4vh,58px);max-width:1220px}
+.sea{inset:-22px;background:#1f3154 var(--scene) center/100% 100% no-repeat;transform:translate3d(var(--sx,0px),var(--sy,0px),0);transition:transform .65s ease-out}
+header,section,nav,#none,dialog,.deck{isolation:isolate;border-radius:32px;box-shadow:var(--shade);background:var(--glass);color:white;border:1px solid #ffffff3d;-webkit-backdrop-filter:blur(26px) saturate(135%);backdrop-filter:blur(26px) saturate(135%)}
+header,section,nav,dialog,.deck{--lx:10%;--ly:0%}
+header,section{position:relative}
+header:before,section:before,nav:before,dialog:before,.deck:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:4px;background:radial-gradient(220px circle at var(--lx) var(--ly),#fffe,transparent 95%),linear-gradient(140deg,#ffffff70,transparent 27%,#ffffff15 70%,#fff5),none;opacity:.38;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+header{padding:29px 38px;margin-bottom:26px;background:linear-gradient(110deg,#24345266,#99bafa20);transition:transform .6s ease-out;transform:perspective(1400px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+h1{color:#fff;font-size:clamp(35px,4vw,55px);font-weight:640;margin:9px 0 17px}
+header small,section small,nav small,footer,nav b{color:#dbeaff}header small{font-weight:600}i{background:#8ffaff;box-shadow:0 0 12px #63ffff}
+header .bot{width:34%;right:3%;translate:var(--bx,0px) var(--by,0px);transition:translate .42s ease-out}
+.stats span,.deck,article>div a,button,#menu,.tile{border:1px solid #ffffff35;background:linear-gradient(155deg,#ffffff29,#ffffff0a),#ffffff0d;box-shadow:inset 0 1px 1px #fff3,inset 0 -2px 3px #fff1,0 5px 10px #02061a12;color:#fff;border-radius:28px}
+.stats svg{stroke:#c0efff}.stats span{font-size:13px;font-weight:500}
+main{gap:26px}nav{background:linear-gradient(135deg,#9eb7db23,#2c364932),#101b33ab;scrollbar-color:#ffffff30 transparent}
+nav a,nav b,nav a.active,nav a.active b{color:white}nav a{font-weight:500;isolation:isolate;border-radius:30px}
+nav a.active{background:none;box-shadow:none;font-weight:650}nav a.active:after{background:#aaf6ff;box-shadow:0 0 10px #78e2ff}
+nav b{opacity:.76}.glider{pointer-events:none;position:absolute;top:0;left:0;z-index:-1;background:linear-gradient(120deg,#f7ffff50,#dafaff23 60%,#c6ebff47);border-radius:28px;box-shadow:0 7px 14px #02153128,inset 0 1px 2px #fffd,inset 1px -1px 2px #fff7,inset -1px 0 3px #fff4}
+input,#q{color:white;border-color:#ffffff20;background-color:#08173150;box-shadow:0 1px 0 #ffffff32,inset 0 2px 6px #0002;border-radius:24px}#q{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' stroke-width='2' fill='none'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L21 21'/%3E%3C/svg%3E")}
+#q::placeholder{color:#e4ebfa}
+.deck{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:12px 0 2px;border-radius:22px;font-size:15px}
+.deck svg,.tile svg,.round svg{height:20px;width:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+section{background:linear-gradient(125deg,#c1d5ff1c,#fff1),#111c33b8;color:#f4f6ff;padding:32px 36px;margin-bottom:24px}
+section h2{font-weight:640}section small{letter-spacing:.07em;color:#bcecff}article>div a{background-color:#1120448a;font-size:13px;padding:11px 16px}
+article>div{margin-bottom:16px;gap:9px}table{background:#0d183422}th{background:#e5f7ff17;color:#e3f1ff}
+aside{background:#f9ad5014;color:#ffebcb;border:1px solid #ffdc9140}.box{background:#effbff0c;border-color:#ffffff30}pre{background:#080f21bd;border:1px solid #ffffff28}input[type=checkbox]{accent-color:#5ed4ff}
+footer{color:#f1f6ff;text-shadow:0 1px 5px #020b21}
+dialog{background:linear-gradient(130deg,#d5efff24,#b2bcff0d),#0b1533c2;position:fixed;padding:26px;width:min(850px,94vw);max-height:90dvh;overflow:auto;scrollbar-width:thin}
+dialog::backdrop{background:#03091b66;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+dialog[open]{animation:appear .38s var(--ease)}dialog h2{margin:0;font-size:26px}.bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.round{width:44px;height:44px;display:grid;place-items:center;padding:0;margin:0}
+#tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{min-width:0;display:flex;flex-direction:column;align-items:start;gap:11px;position:relative;padding:16px;border-radius:23px;margin:0;text-align:left;line-height:1.3;font-size:15px}
+.tile em{font-style:normal;position:absolute;right:15px;top:17px;font-size:12px;opacity:.76}
+.tile svg{width:42px;height:42px;padding:9px;stroke:white;background:linear-gradient(130deg,hsl(var(--h) 88% 73%),hsl(calc(var(--h) + 32) 70% 53%));border-radius:50%;box-shadow:inset 1px 1px 3px #fffa,0 5px 15px #16173335}
+.tile[aria-current=true]{outline:2px solid #b1f3ff;background-color:#9cdaff38}
+.enter section,.enter article>div{animation:none}
+@keyframes appear{from{opacity:0;filter:blur(9px);transform:scale(.94) translateY(8px)}to{opacity:1;filter:blur(0);transform:none}}
+button,nav a,article>div a{transition:scale .43s var(--bounce),transform .3s var(--ease),background-color .27s,box-shadow .3s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){
+nav a:not(.active):hover,article>div a:hover,button:hover{background-color:#ffffff2e;box-shadow:inset 0 1px 2px #ffffff57,0 8px 18px #02102c26;transform:translateY(-1px)}
+article>div a:hover{background-color:#334665d9}
+.tile:hover{scale:1.045;transform:translateY(-3px)}
+}
+button:active,nav a:active,article>div a:active{scale:.93 .88;transition:scale .09s}
+:focus-visible{outline:2px solid #a6f2ff!important}
+@media(max-width:960px){section{padding:26px}main{gap:16px}header{padding:24px}.stats span{font-size:12px}}
+@media(max-width:800px){
+body{padding:12px 10px 40px}.sea{background-size:cover;background-position:68% center}nav{border-radius:26px;background:#12203bbd}nav:before{display:none}.glider{display:none}nav a.active{background:#ffffff33;box-shadow:inset 0 1px 2px #fffa}
+header{margin-bottom:14px}.deck{display:none}#menu{display:flex;align-items:center;gap:6px;justify-content:center}#menu svg{width:16px;height:16px}
+section{border-radius:25px;padding:22px 18px}article>div{margin-bottom:10px}#tiles{grid-template-columns:repeat(3,1fr)}
+header:before,section:before,dialog:before{background-attachment:scroll;padding:2px}dialog{padding:18px}
+}
+@media(max-width:600px){header{padding:18px 14px;border-radius:26px}h1{font-size:clamp(27px,7.8vw,40px)}header .bot{width:46%;right:-3%}.stats span{font-size:clamp(10px,2.7vw,13px)}#tiles{grid-template-columns:1fr 1fr;gap:9px}.tile{font-size:14px;padding:12px;gap:8px;min-height:110px}.tile svg{width:36px;height:36px;padding:7px}.bar{margin-bottom:12px}dialog h2{font-size:22px}dialog{padding:15px}.tile em{top:12px;right:12px}}
+}
+@media print{dialog,.deck,.glider{display:none!important}}
+@media screen{
+dialog:before{display:none}
+dialog{overscroll-behavior:contain}
+.bar{position:sticky;top:-26px;z-index:3;margin:-26px -26px 12px;padding:17px 26px 12px;background:#253552ec;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+@media(max-width:800px){.bar{top:-18px;margin:-18px -18px 14px;padding:14px 18px 10px}}
+@media(max-width:600px){.bar{top:-15px;margin:-15px -15px 13px;padding:12px 15px 9px}}
+.tile{scroll-margin-top:80px}
+}
+#offline{display:flex;align-items:center;gap:6px;color:#eff8ff;font-size:12px;line-height:1.2;margin:11px 0 0 4px;font-weight:550}
+#offline:before{content:"";width:7px;height:7px;border-radius:50%;background:#ffe5a0}
+#offline[data-ok="1"]:before{background:#80ffc8;box-shadow:0 0 8px #80ffc899}
+#offline[data-ok="0"]:before{background:#ff977c}
+@media print{#offline{display:none}}@media screen{
+html{scroll-padding-bottom:104px;scroll-padding-top:104px}
+body{overflow-x:clip;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+.sea::before{content:"";position:absolute;inset:-14%;background:radial-gradient(ellipse at 68% 32%,#47dfff33,transparent 28%),radial-gradient(ellipse at 24% 42%,#9f78ff52,transparent 24%);animation:glow 16s ease-in-out infinite alternate}
+@keyframes glow{from{transform:translate(-5%,-4%) rotate(-7deg);opacity:.45}to{transform:translate(6%,4%) rotate(9deg);opacity:1}}
+.skyline{position:absolute;height:1px;width:120px;background:linear-gradient(90deg,transparent,#9cf6ff);opacity:0;box-shadow:0 0 7px #92d8ff;animation:meteor 14s linear infinite;left:-18%;top:3%;pointer-events:none}
+.skyline:nth-child(2){left:52%;top:0;animation-delay:6s;animation-duration:19s}
+@keyframes meteor{0%{transform:rotate(21deg) translateX(0);opacity:0}4%{opacity:1}12%,100%{transform:rotate(21deg) translateX(58vw);opacity:0}}
+.bot .blink{translate:var(--eyeX,0px) var(--eyeY,0px);transition:translate .34s ease-out}
+.bot .orbit{stroke-dasharray:30 370;animation:orbit 5.2s ease-in-out infinite;filter:drop-shadow(0 0 4px #c5faff)}
+@keyframes orbit{from{stroke-dashoffset:36}to{stroke-dashoffset:-364}}
+#reader{display:flex;align-items:center;gap:6px;max-width:100%;margin:0 0 15px;position:sticky;top:12px;z-index:3;isolation:isolate;border-radius:28px;padding:6px;background:linear-gradient(115deg,#344967c9,#15233fcf);border:1px solid #fff4;box-shadow:inset 0 1px 2px #fff3,0 12px 30px #030e2433;backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%)}
+#reader button,.saveHere{padding:0;margin:0;flex:none;display:grid;place-items:center;width:44px;height:44px;position:relative}
+#reader svg,.saveHere svg,#saved svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#reader button:disabled{opacity:.36;pointer-events:none}
+#reader #jump{width:auto;display:flex;align-items:center;min-width:0;flex:1;justify-content:flex-start;border-radius:18px;text-align:left;gap:12px;padding:0 12px;border:0;box-shadow:none;background:transparent}
+#reader #jump:hover{background:#ffffff12}
+#jump span{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#jump b{font:600 12px/1.3 system-ui;letter-spacing:.04em;color:#a6f1ff;white-space:nowrap}
+#jump .line{height:4px;flex:1;min-width:28px;border-radius:10px;background:#ffffff25;overflow:hidden}
+#jump .line div{height:100%;background:linear-gradient(90deg,#96a9ff,#80f8ff);transform-origin:left;transform:scaleX(0);transition:transform .19s ease-out}
+#jump output{font-size:12px;color:#dcf7ff;font-variant-numeric:tabular-nums;min-width:35px;text-align:right}
+#reader #savedBtn{width:auto;display:flex;padding:0 15px;gap:7px;align-items:center}
+#savedBtn span{font-size:13px;font-weight:550}
+#reader #savedBtn.has{color:#abf4ff}
+.saveHere{float:right;margin:-6px -9px 5px 10px;width:39px;height:39px;background:#cdebff0c;color:#def5ff}
+.saveHere[aria-pressed=true]{color:#8bfaff;background:#51e3f22b;box-shadow:inset 0 1px 2px #fff4,0 0 20px #53f6ff1e}
+.saveHere[aria-pressed=true] svg,#savedBtn.has svg{fill:currentColor}
+#saved{max-width:560px}
+#savedList{display:grid;gap:9px}
+#savedList a{display:flex;align-items:center;gap:14px;padding:14px;color:#fff;text-decoration:none;border:1px solid #fff2;background:#ffffff0b;border-radius:18px}
+#savedList a:hover{background:#ffffff20}
+#savedList b{color:#9eefff;flex:none}
+#savedList p{margin:8px 0 12px}
+#savedList .last{border-color:#9aeaff80;background:#8ae9ff18}
+#savedList small{margin:9px 4px;color:#bbddff}
+.wave{position:absolute;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,transparent 40%,#bcfaff46 85%,#fff5 97%,transparent);transform:scale(0)}
+.tile,button:not(#jump),article>div a{overflow:hidden}
+article>div a{position:relative}
+nav a.active:after{animation:lit .6s ease-out}
+@keyframes lit{50%{box-shadow:0 0 0 8px #afffff22,0 0 18px #76eaff}}
+#catalog[open] .tile{animation:tilesIn .39s var(--ease) backwards;animation-delay:var(--stagger)}
+@keyframes tilesIn{from{opacity:0;transform:translateY(12px) scale(.93);filter:blur(3px)}}
+#note{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;background:#112542ed;padding:10px 20px;border:1px solid #e8ffff66;border-radius:30px;color:white;font-size:14px;max-width:90vw;text-align:center;pointer-events:none;box-shadow:0 10px 24px #0003}
+#note:empty{display:none}
+@media(min-width:801px){html{scroll-padding-top:90px}#reader{max-width:calc(100vw - 338px)}}
+@media(max-width:800px){
+#reader{position:fixed;top:auto;bottom:calc(9px + env(safe-area-inset-bottom));left:10px;right:10px;max-width:520px;margin:0 auto;padding:5px;gap:4px;z-index:6}
+#reader #savedBtn{width:44px;justify-content:center;padding:0}
+#savedBtn span{display:none}
+#reader #jump{display:grid;grid-template-columns:1fr auto;gap:1px 6px;padding:1px 6px;align-content:center}
+#jump b{font-size:11px}#jump output{grid-row:1;grid-column:2;font-size:11px}
+#jump span{grid-row:2;grid-column:1/-1;font-size:13px;line-height:1.35}
+#jump .line{grid-row:3;grid-column:1/-1;margin-top:3px;height:3px}
+#note{bottom:calc(75px + env(safe-area-inset-bottom));width:max-content}
+.saveHere{margin:0 0 5px 6px}
+}
+}
+@media print{#reader,.saveHere,#note{display:none!important}}
+@media screen{
+:root{--accent:#77e9db;--line:#97dbe024;--shade:inset 0 1px 0 #ffffff0f,0 12px 30px #00000029;--glass:linear-gradient(125deg,#15242af5,#10191ef5)}
+body{background:#080e12;color:#e3eff2;padding-top:23px}
+.sea{background-color:#080e12;background-image:linear-gradient(#76e7e009 1px,transparent 1px),linear-gradient(90deg,#76e7e009 1px,transparent 1px),radial-gradient(ellipse at 70% 4%,#0e404440,transparent 63%);background-size:35px 35px,35px 35px,100% 100%}
+.sea:before{background:radial-gradient(ellipse at 75% 30%,#00ffdb0f,transparent 36%),radial-gradient(ellipse at 8% 62%,#37adca14,transparent 28%)}
+.sea svg{animation:none}
+.trace{stroke:#3ddfcc;stroke-width:2;stroke-dasharray:38 740;animation:power 9s linear infinite;filter:drop-shadow(0 0 4px #38fae6)}
+@keyframes power{from{stroke-dashoffset:760}to{stroke-dashoffset:-780}}
+header,section,nav,#none,dialog,#reader{border:1px solid #8cc9cd33;border-radius:22px;box-shadow:var(--shade);background:var(--glass);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+header{background:radial-gradient(ellipse at 75% 70%,#1a8c873b,transparent 46%),linear-gradient(111deg,#101d24 25%,#0a1a1fec);margin-bottom:20px;padding:31px 38px}
+header:before,section:before,nav:before,dialog:before,.deck:before{padding:1px;opacity:.85;background:radial-gradient(165px circle at var(--lx) var(--ly),#60f8eabd,transparent 95%)}
+header:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(#91ece752 .9px,transparent 1.1px) 0 0/19px 19px;mask-image:linear-gradient(90deg,transparent 37%,black)}
+header .machine{width:43%;right:1%;filter:drop-shadow(0 12px 11px #0007)}
+.schematic{animation:drift 6s ease-in-out infinite}
+@keyframes drift{50%{transform:translateY(-5px)}}
+.led{animation:flash 2.8s ease-in-out infinite;filter:drop-shadow(0 0 6px #00ffa6)}
+@keyframes flash{50%{opacity:.35}}
+.pulseArc path{opacity:0;animation:echo 2.8s infinite}
+.pulseArc path:nth-child(2){animation-delay:.21s}.pulseArc path:last-child{animation-delay:.42s}
+@keyframes echo{0%,53%,100%{opacity:0}18%{opacity:.94}}
+h1{font-size:clamp(35px,4.2vw,57px);font-weight:690;letter-spacing:-.05em;color:#f5fbfb}
+h1 em{color:#69e8d5;font-style:normal}
+header small,section small,nav small,#savedList small,nav b,#jump b{font-family:ui-monospace,Consolas,monospace;color:#72e8d6;font-weight:600}
+header small{letter-spacing:.13em}i{background:#66ead5;box-shadow:0 0 12px #64ffe6}
+.stats span{background:#8ee6f009;box-shadow:none;border:1px solid #80d5d72a;color:#c7e3e3;border-radius:9px}
+.stats svg{stroke:#71e1d3}
+#offline{color:#a7c7c7;font-weight:450}
+main{gap:20px}
+nav a,.deck,button,#menu,#q,input,article>div a,.tile,#wiring{border-radius:13px}
+nav a{color:#c2d2d7}nav a.active,nav a.active b,#reader #savedBtn.has{color:#9dfded}
+nav a.active:after{background:#61efd8;box-shadow:0 0 10px #50eece}
+nav b,nav small{color:#94aeb5}
+.glider{border-radius:13px;background:linear-gradient(110deg,#26e8c72b,#24858333);box-shadow:inset 0 0 0 1px #37e0cc66,inset 2px 0 #64eeda}
+#q,input{background-color:#061014ba;border-color:#94bdc52e;color:#efffff}#q::placeholder{color:#95adb5}
+button,.deck,#menu,#reader button,.tile,article>div a{background-color:#183037;border-color:#7ac4c839;box-shadow:inset 0 1px 1px #fff1;color:#d9f6f5}
+article>div a{background:#13232aec}
+#reader{background:#101f24ef;border-radius:18px;top:10px;margin-bottom:12px}
+#reader #jump{padding:0 10px}#jump .line div{background:linear-gradient(90deg,#35aeb3,#74fbe0)}
+#jump output,#savedList b{color:#86eadd}
+#jump span{font-weight:570}
+section{background:linear-gradient(118deg,#142127fa,#111a20f5);color:#d2e0e5;padding:30px 34px}
+section h2{color:#f3fafb;letter-spacing:-.03em}section h3{color:#edf7f8}
+table,.box{background:#09151a66;border-radius:14px}
+th{background:#488f941c;color:#98e6df}td:first-child{color:#e4f2f4}
+aside{background:#ffbb5e0d;border-color:#d9a56548}
+pre{background:#070f13eb;color:#adf0db;border-color:#51908c60;border-radius:14px}
+input[type=checkbox]{accent-color:#58dec8}
+footer{color:#9ab0b9}
+dialog,.bar,#note{background:#122027f7}
+.tile{border-radius:17px;background:#1a3037}.tile svg{box-shadow:inset 0 0 0 1px #56e9cf55;color:#70edd8;background:#104444;border-radius:13px}
+.tile:nth-child(3n+2) svg{color:#8fddff;background:#18384b;box-shadow:inset 0 0 0 1px #6acaff42}
+.tile:nth-child(3n) svg{color:#ffc685;background:#3c3128;box-shadow:inset 0 0 0 1px #ffba6345}
+.tile[aria-current=true]{outline-color:#65ead4;background:#1c4544}
+@media(hover:hover){article>div a:hover,button:hover,#reader button:not(:disabled):hover,.tile:hover{background-color:#225051;border-color:#6cedd799}}
+@media(max-width:960px){header{padding:25px}section{padding:23px}main{gap:13px}header .machine{width:39%}}
+@media(max-width:800px){#reader{top:auto;margin:0 auto}nav{background:#112127f5;border-radius:18px}header{margin-bottom:12px}section{border-radius:19px;padding:20px 17px}#reader #jump{padding:0 5px}}
+@media(max-width:600px){header{padding:18px 14px}h1{font-size:clamp(27px,7.8vw,40px);max-width:60%}header small{letter-spacing:.05em}header .machine{width:52%;height:auto;top:12%;right:-4%}header .machine text{display:none}.stats span{font-size:clamp(10px,2.7vw,13px)}}
+}
+@media screen and (max-width:600px){table{table-layout:auto;font-size:12px;hyphens:auto}th,td{padding:9px 5px}section{overflow-wrap:anywhere}td,th{word-break:normal}table:has(th:nth-child(4)){font-size:11.5px}header .machine{top:14%}}
+@media screen{section:target{border-color:#5bdac394}}
+</style><style>
+:root{color-scheme:light;--ink:#152f33;--frost:#4f666b;--cyan:#006e60;--accent:#007865;--line:#cfe0da;--sky:#ebf3ee;--paper:#ffffffed;--shade:0 6px 21px #1e544509,inset 0 1px 0 white}
+html,body{background:#edf4ef;color:var(--ink)}
+body{background:transparent}
+#sky,.sea{background:linear-gradient(#247d6708 1px,transparent 1px),linear-gradient(90deg,#247d6708 1px,transparent 1px),radial-gradient(ellipse at 75% 0%,#d1eee3,transparent 65%),#edf4ef;background-size:35px 35px,35px 35px,100% 100%,100% 100%}
+.sea svg{opacity:.17}
+dialog,#guide,#zoom{background:#f0f6f2;color:#132e32;border:1px solid #fff;box-shadow:0 30px 90px #09261d42}
+dialog::backdrop{background:#0b241e70;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.bar,#guide .bar{background:#fafffcf7;color:var(--ink);border-color:#d0ded8}
+input,select,textarea,#q,#branch,#branch option{background:#f7faf8;color:#183636;border:1px solid #c9ded6;box-shadow:none}
+input::placeholder,#q::placeholder{color:#55716a}
+footer,footer summary,footer details{color:#506a63}
+a,a:hover{color:#006956}
+button,.deck,#menu,#reader button,.tile,article>div a,button:not(.active):not(.main){background:#eff6f2;color:#23453f;box-shadow:none;border-color:#cfdfd9}
+button:hover,button:not(.active):not(.main):hover,#reader button:not(:disabled):hover,article>div a:hover,nav a:not(.active):hover{background:#def1e9;color:#075547;border-color:#87c5b5;box-shadow:0 4px 12px #224a4010}
+:focus-visible{outline:3px solid #ed934b;outline-offset:2px}
+@keyframes liftIn{from{opacity:0;transform:translateY(12px) scale(.987)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:.3;translate:0 9px}to{opacity:1;translate:0 0}}
+@keyframes popStar{45%{scale:1.26;rotate:7deg}}
+@media(prefers-reduced-motion:no-preference){
+dialog[open]{animation:liftIn .32s cubic-bezier(.16,.82,.22,1)}
+dialog[open]::backdrop{animation:mist .25s ease-out}
+@keyframes mist{from{opacity:0}}
+.refbox,#list button:nth-child(-n+8),#savedList a,header{animation:settle .35s ease-out backwards}
+:is(.refbox,#list button,#savedList a):nth-child(2){animation-delay:40ms}
+:is(.refbox,#list button,#savedList a):nth-child(3){animation-delay:80ms}
+:is(.refbox,#list button,#savedList a):nth-child(4){animation-delay:120ms}
+.fav[aria-pressed=true],.saveHere[aria-pressed=true],#modes .active svg,nav button.active svg{animation:popStar .36s ease-out}
+progress::-webkit-progress-value{transition:width .6s}
+@media(hover:hover){.refbox,.figure{transition:translate .24s,box-shadow .24s}.refbox:hover,.figure:hover{translate:0 -2px;box-shadow:0 9px 24px #18403110}}
+}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important}}
+</style>
+<style>
+header{background:radial-gradient(ellipse at 72% 58%,#26756677,transparent 50%),linear-gradient(115deg,#10292c,#11443f);border:0;box-shadow:0 12px 30px #16423818}
+header .machine{filter:drop-shadow(0 10px 9px #001c1a44);right:2%;width:41%}
+header h1 em{color:#83f3ce}
+header small{color:#acf4df}
+@media(max-width:600px){header .machine{right:-2%;width:46%;top:16%}}
+.boom{transform-origin:317px 151px;animation:rotateArm 7s ease-in-out infinite}
+.fore{transform-origin:217px 49px;animation:rotateFore 7s ease-in-out infinite}
+.wrist{transform-origin:106px 88px;animation:rotateWrist 7s ease-in-out infinite}
+.load{animation:carry 7s ease-in-out infinite}
+.leftjaw,.rightjaw{animation:grip 7s ease-in-out infinite;--dx:-7px}.rightjaw{--dx:7px}
+@keyframes rotateArm{0%,21%,75%,100%{transform:none}43%,54%{transform:rotate(5deg)}}
+@keyframes rotateFore{0%,21%,75%,100%{transform:none}43%,54%{transform:rotate(6deg)}}
+@keyframes rotateWrist{0%,21%,75%,100%{transform:none}43%,54%{transform:rotate(-11deg)}}
+@keyframes carry{0%,21%,75%,100%{transform:none}43%,54%{transform:translate(4px,-31px)}}
+@keyframes grip{0%,10%,85%,100%{transform:translateX(var(--dx))}19%,76%{transform:none}}
+nav,section,#reader,#none{background:var(--paper);border-color:#d4e4dd;color:#233b3d;box-shadow:var(--shade)}
+nav a,nav b,nav small,#savedList a,#savedList small{color:#49615e}
+nav a.active,nav a.active b,#reader #savedBtn.has,section small,#jump output,#reader #jump b,#savedList b,.saveHere[aria-pressed=true],section a,section code{color:#006656}
+nav a.active:after{background:#009c77}
+.glider,.tile[aria-current=true],#savedList .last,button.saveHere[aria-pressed=true]{background:#d7f3e7;box-shadow:inset 0 0 0 1px #8ad1b7}
+#reader #jump,#reader #jump:hover{background:transparent;color:#19332f}
+#jump .line{background:#dae6df}#jump .line div{background:#039878}
+section h2,section h3,td:first-child{color:#142f30}
+table,.box,#savedList a{background:#f3f8f5}
+td,th,#savedList a{border-color:#d6e4de}
+th{background:#e2f2eb;color:#195e50}
+aside{background:#fff5e3;border-color:#f6cb90;color:#69421d}
+section pre,pre code{background:#122c30;color:#c5f8e6}
+#note{color:white}
+@media(max-width:800px){nav a.active{background:#d7f3e7}}
+</style>
+<style>
+.sea,.sea::before,.sea svg,.trace,#sky,#sky *{animation:none!important;transform:none!important;transition:none!important}
+.trace{display:none}
+:root{--surface:linear-gradient(120deg,#ffffffed,#fcfffdc9);--edge:#fff;--ring:#6bb49d33;--muted:#e7f2eb;--soft:#274b43;--beam:#075d50}
+:root.night{color-scheme:dark;--surface:linear-gradient(125deg,#183036ee,#102127ed);--edge:#95f8dc29;--ring:#79d3c130;--muted:#1c383b;--soft:#d1ede5;--beam:#98f5dc;--ink:#effff9;--cyan:#83e5cd;--line:#38625c;--frost:#bddbd4;background:#0a171a}
+html.night body{color:#d5eae6}
+.night #sky,.night .sea{background-color:#0a171a;background-image:linear-gradient(#92dfc205 1px,transparent 1px),linear-gradient(90deg,#92dfc205 1px,transparent 1px),radial-gradient(ellipse at 70% 0%,#133731,transparent 65%)}
+html :is(.course nav,.course section,.course #reader,.course #none,.textbook header,.textbook aside,.textbook #reader article,.textbook #work article,.textbook .refbox,dialog,#guide,#zoom){
+ background:var(--surface);border-color:var(--ring);box-shadow:inset 0 1.5px 1px var(--edge),inset 1px 0 1px var(--edge),inset 0 -2px 4px #47887710,0 9px 26px #0f44380b;
+ backdrop-filter:blur(19px) saturate(135%);-webkit-backdrop-filter:blur(19px) saturate(135%)}
+:is(.course section,.textbook header,.textbook article,.textbook .refbox,.course #reader)::after{content:'';position:absolute;inset:0;pointer-events:none;border-radius:inherit;padding:2px;background:linear-gradient(135deg,var(--edge),transparent 30%,#7be2c035 67%,var(--edge));mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;backdrop-filter:url(#glassEdge);z-index:2}
+.night :is(dialog,#zoom,#guide,#none,#reader p,#work p,#reader h3,#reader h2,#work h1,#reader article,#work article,section,section h2,section h3,td:first-child,#matches h3,.refbox small,footer,footer summary,footer details,small,#score,#count,#pos,#savedList small,.figure figcaption){color:#d3eae6}
+.night :is(.bar,#guide .bar,#guide #matches,.refbox .equation,#reader .formula,.formula,.lab,.fact,#ans,.figure,#outline,#modes,table,.box,#savedList a,.tile,#menu,#q,#search,input,select,#branch,#branch option,textarea,button:not(.main):not(.active),#reader button,#modes button:not(.active),article>div a,#outline button,#list button:not(.selected)){background-color:#183135;background-image:none;color:#d4ede8;border-color:#32514f;box-shadow:none}
+.night :is(.refbox .equation,.refbox .copy,#matches .jump,#reader #tick,#related,.fact strong,#list em,#list em.ok,.tag,section small,#jump output,#reader #jump b,#savedList b,section a,section code,nav a,nav b,nav small,#reader #jump,#reader #savedBtn.has,.saveHere[aria-pressed=true],a){color:#89e8cd}
+.night :is(#list button.selected,#list button:hover,.glider,nav a.active,.tile[aria-current=true],button:not(.active):not(.main):hover,#savedList .last){background:#23534b;color:#d5fff3;border-color:#66ad97}
+.night :is(.examplebox,.refbox .out,#msg.ok){background:#184738!important;color:#beffe7}
+.night .examplebox b,.night #list .selected em{color:#a7f6da}
+.night .course aside,.night #msg.warn{background:#483520!important;color:#ffdea4}
+.night :is(td,th){border-color:#35564f}.night th{color:#9edecd}.night input::placeholder,.night #q::placeholder{color:#aecac4}
+.night .textbook header .brand{color:#e2fff7}.night .course th{background:#234546;color:#c5f8e9}.night .textbook progress{background:#34514d}.night .textbook .refbox small{color:#d3eee3}.night .course .tile b,.night .course .tile small{color:#ddf6f0}.night #list button.selected em{color:#adffe4}
+.night #search{padding-left:12px}
+.night .refbox button.fav[aria-pressed=true]{color:#ffcb6b!important}
+.night #guide .refbox{background:#142c2f;color:#e5fff7}
+.night #reader .hero #outline{background:transparent}
+.focused body>header,.focused body>nav,.focused body>footer,.focused main>nav,.focused .textbook main>aside,.focused .course main>div>#reader,.focused .course article>div:first-child,.focused .hero .crystal{display:none!important}
+.focused main{display:block!important;max-width:865px;margin:14px auto}
+.focused .course{padding-top:0}
+.focused .course article:not([hidden]){margin-top:0}
+.focused #reader #rt,.focused #outline{max-width:100%}
+.focused .course main #reader{display:none!important}
+.focused .course main #reader+#none{margin-top:20px}
+.focused .course #reader~article>div:first-child{display:none}
+.focused .course nav.open{display:none!important}
+.focused .course section{scroll-margin:10px}
+.focused .textbook main>section{width:100%}
+.focused .course section,.focused .textbook article{rotate:none!important}
+#msg.ok:not(:empty){display:flex;align-items:flex-start;gap:12px}
+.wincheck{position:relative;display:grid;place-items:center;flex:none;width:28px;height:28px;background:#078956;color:white;border-radius:50%}
+.wincheck:before{position:absolute;content:'';inset:0;border-radius:50%;border:2px solid #0aad71;opacity:0}
+.wincheck svg{width:19px;height:19px;stroke:currentColor;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:no-preference){
+html,section,header,nav,article,aside,.bar,#reader,dialog,.refbox,#matches,body,button,input,td,th,p,h2,h3{transition-property:background-color,color,box-shadow,border-color,rotate,translate,transform,opacity;transition-duration:.32s}
+.tilting{will-change:rotate;transition:rotate .16s ease-out!important}
+.wincheck{animation:win .5s ease-out}.wincheck:before{animation:wave .8s ease-out}.wincheck path{stroke-dasharray:28;animation:draw .45s ease-out}
+@keyframes win{0%{scale:.45}55%{scale:1.15}100%{scale:1}}
+@keyframes wave{from{opacity:1}to{scale:2;opacity:0}}
+@keyframes draw{from{stroke-dashoffset:28}to{stroke-dashoffset:0}}
+.textbook nav button:nth-child(2):hover svg,.textbook nav button:nth-child(2).active svg{animation:spinGear 1.7s ease}
+.textbook nav button:nth-child(3):hover svg,.textbook nav button:nth-child(3).active svg,.course .stats span:last-child:hover svg{animation:chip 1.25s ease}
+@keyframes spinGear{to{rotate:1turn}}
+@keyframes chip{45%{color:#1de5af;filter:drop-shadow(0 0 4px #25e6a8);scale:1.18}}
+}
+</style>
+<body class="course"><svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs><filter id="glassEdge" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".025" numOctaves="1" result="wave"/><feDisplacementMap in="SourceGraphic" in2="wave" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg><div class="sea" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 1440 980" preserveAspectRatio="none" fill="none">
+<defs><g id="traces" stroke="currentColor"><path id="routeWire" d="M-20 110H61L112 161V320L78 354V575L143 640H260L313 693V1020"/><path d="M-30 128H54L99 173V310L63 346V588L133 658H250L294 705V1020M-10 540H37V274L65 246V194M36 660V838L123 925V1010M0 694H18V860L86 928V995M0 900H30L78 953"/><circle cx="65" cy="188" r="6"/><circle cx="36" cy="654" r="6"/><circle cx="78" cy="953" r="5"/></g></defs>
+<g color="#216661" opacity=".54"><use href="#traces"/><use href="#traces" transform="translate(1440 980) rotate(180)"/></g>
+<use class="trace" href="#routeWire"/><use class="trace" href="#routeWire" transform="translate(1440 980) rotate(180)" style="animation-delay:-5s"/></svg></div>
+<dialog id="catalog" aria-labelledby="gridtitle"><div class="bar"><h2 id="gridtitle">Все уроки</h2><button class="round" id="closeGrid" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div><div id="tiles"></div><button id="wiring" class="deck" style="display:flex">Справочник подключений ↗</button></dialog><header><div class="intro"><small><i></i>ВсОШ · Робототехника · 2026–27</small><h1>Практика <em>на роботе</em></h1>
+<div class="stats"><span><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="5"/><path d="M10 9l5 3-5 3z"/></svg>12 вебинаров</span><span><svg viewBox="0 0 24 24"><path d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18"/></svg>14 скетчей</span><span><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/><rect x="10" y="10" width="4" height="4"/></svg>Arduino-Pico</span></div><div id="offline" role="status">Сохранение…</div></div>
+<svg class="bot machine" viewBox="0 0 440 240" fill="none" aria-hidden="true">
+<defs>
+<linearGradient id="shell" x2=".28" y2="1"><stop stop-color="#fff"/><stop offset=".54" stop-color="#e0f3ef"/><stop offset="1" stop-color="#90b5b3"/></linearGradient>
+<linearGradient id="hub" x2=".2" y2="1"><stop stop-color="#496663"/><stop offset="1" stop-color="#102725"/></linearGradient>
+<linearGradient id="orange" x2=".3" y2="1"><stop stop-color="#ffda91"/><stop offset="1" stop-color="#fa853b"/></linearGradient>
+<g id="joint"><circle r="26" fill="url(#hub)" stroke="#0a2223" stroke-width="2"/><circle r="21" stroke="#709690"/><circle r="16" fill="url(#shell)"/><circle r="11" fill="url(#hub)" stroke="#fff"/><circle r="6" fill="#6ef4c9"/><path d="M-19 0h3m32 0h3M0-19v3M0 16v3" stroke="#c6e4df" stroke-width="2"/></g>
+</defs>
+<g stroke="#86dfc4" opacity=".36"><circle cx="210" cy="142" r="115" stroke-dasharray="2 7"/><path d="M32 205H410M43 213h331M72 71H45m14-14v28m303-29h29m-14-14v28M100 38v168m236-117v119" stroke-dasharray="5 6"/><path d="M80 134A141 141 0 0 1 270 24"/></g>
+<ellipse cx="227" cy="207" rx="177" ry="12" fill="#001b1b" opacity=".38"/>
+<path d="M56 202l12-20h76l12 20v6H56z" fill="url(#hub)" stroke="#749591"/><rect x="63" y="188" width="86" height="4" rx="2" fill="#64edd0"/>
+<g class="load"><path d="M85 144h42v38H85z" fill="url(#orange)" stroke="#ffe0a6"/><path d="M85 144l7-6h42l-7 6" fill="#ffda8a"/><path d="M127 144l7-6v37l-7 7" fill="#c7652d"/><path d="M101 144h10v13h-10z" fill="#ffe5ab"/></g>
+<path d="M265 203l12-20h81l14 20v6H265Z" fill="url(#hub)" stroke="#77948f"/><path d="M275 193l8-32h68l10 32Z" fill="url(#shell)"/><path d="M280 179h75" stroke="#314c4d" stroke-width="7"/><path d="M289 179h17" stroke="#54ffd1" stroke-width="3"/>
+<g class="boom">
+<path d="M331 151Q306 14 219 48" stroke="#0b1e20" stroke-width="12"/><path d="M331 151Q306 14 219 48" stroke="#638382" stroke-width="2"/>
+<path d="M293 165L196 66q-17-23 7-39 17-11 34 3l102 103q18 22-3 39-22 16-43-7" fill="url(#shell)" stroke="#bce2da" stroke-width="2"/>
+<path d="M242 76l51 51" stroke="#86aba6" stroke-width="13" stroke-linecap="round"/><path d="M242 75l51 51" stroke="#223b3b" stroke-width="9" stroke-linecap="round"/><path d="M243 76l31 31" stroke="#6cfad1" stroke-width="3" stroke-linecap="round"/>
+<g class="fore">
+<path d="M104 85Q132 16 214 48" stroke="#092327" stroke-width="9"/><path d="M104 84Q132 16 214 47" stroke="#74938f" stroke-width="2"/>
+<path d="M98 73L208 26q23-7 31 16t-13 30l-113 32q-18 5-23-9t8-22" fill="url(#shell)" stroke="#e6fff6"/>
+<path d="M136 77l42-15" stroke="#34736a" stroke-width="7" stroke-linecap="round"/><path d="M136 76l23-8" stroke="#53e2b9" stroke-width="4" stroke-linecap="round"/>
+<g class="wrist">
+<rect x="96" y="90" width="20" height="30" fill="#9caeac"/><rect x="80" y="113" width="52" height="17" rx="6" fill="url(#hub)" stroke="#8eaba8"/>
+<path class="leftjaw" d="M90 128l-10 12v19" stroke="url(#shell)" stroke-width="8" stroke-linejoin="round"/><path class="rightjaw" d="M122 128l10 12v19" stroke="url(#shell)" stroke-width="8" stroke-linejoin="round"/>
+<path d="M98 121h16" stroke="#ffb766" stroke-width="4" stroke-linecap="round"/>
+</g>
+<use href="#joint" transform="translate(106 88) scale(.73)"/></g>
+<use href="#joint" x="217" y="49"/></g>
+<use href="#joint" transform="translate(317 151) scale(1.24)"/>
+</svg>
+</header>
+<dialog id="saved" aria-labelledby="bookTitle"><div class="bar"><h2 id="bookTitle">Закладки</h2><button class="round" id="closeSaved" aria-label="Закрыть">✕</button></div><div id="savedList"></div></dialog><div id="note" role="status"></div><main><nav><div class="glider" id="rail" hidden></div><input type="search" id="q" placeholder="Поиск по 12 урокам" aria-label="Поиск по всем урокам"><button id="menu" aria-expanded="false">☰ Уроки</button><button class="deck" id="deck"></button><small>Вебинары</small><a href="#v1"><b>01</b>Практический тур</a><a href="#v2"><b>02</b>Плата и датчики</a><a href="#v3"><b>03</b>Моторы и энкодеры</a><a href="#v4"><b>04</b>Дистанция</a><a href="#v5"><b>05</b>Повороты и ПД</a><a href="#v6"><b>06</b>Торможение и Sharp</a><a href="#v7"><b>07</b>Линия и ПИД</a><a href="#v8"><b>08</b>Ультразвук</a><a href="#v9"><b>09</b>I²C и фильтры</a><a href="#v10"><b>10</b>Автомат остановки</a><a href="#v11"><b>11</b>Складской курьер</a><a href="#v12"><b>12</b>Стратегия тура</a><small>Справочник</small><a href="#pins"><b>↗</b>Все подключения</a></nav><div><div id="reader" role="group" aria-label="Чтение урока"><button id="backward" aria-label="Предыдущий урок" title="Предыдущий урок"></button><button id="jump" title="К началу урока"><b id="readerNo"></b><span id="readerName"></span><div class="line"><div id="fill"></div></div><output id="percent" aria-live="off"></output></button><button id="forward" aria-label="Следующий урок" title="Следующий урок"></button><button id="savedBtn" aria-label="Закладки" title="Закладки"></button></div><div id="none" hidden>Ничего не найдено. Попробуй X8, GP2 или MoveSync.</div><article id="v1"><div></div><section><small>31:49　·　02:10 – 05:10</small><h2>Как устроен практический тур</h2><p>На практике ты получаешь мобильного робота, проверяешь оборудование, пишешь автономную программу и рисуешь электрическую схему. Собственный заранее собранный робот относится к проектному туру.</p>
+<table><tr><th>Формат по вебинару</th><th>Что запомнить</th></tr><tr><td>9–11 классы</td><td>Индивидуальная работа на RP2040 или RP2350</td></tr><tr><td>150 + 60 минут</td><td>Основная работа и доработка между попытками</td></tr><tr><td>2 попытки</td><td>За практический тур до 35 баллов</td></tr></table>
+<p>Это изложение лектора. Перед олимпиадой сверь условия своего этапа. Линии, метки, препятствия и вывод ответа на OLED в 14:10 обсуждают как прогноз.</p>
+<h3>Как пользоваться конспектом</h3><p>Начни с <a href="#pins">сверки платы</a>. Для проверки кнопки и датчиков открой №2, для колёс — №3. В №4 и №5 разобраны заезды на другой распиновке. Время над разделом поможет найти слайд в записи.</p></section><section><small>11:10 · 20:10 · 23:10</small><h2>Репетиция на 150 минут</h2><p>Поставь таймер и отмечай выполненные пункты. Отметки действуют до перезагрузки страницы.</p>
+<label><input type=checkbox>0–20 мин · Сверить питание, GPIO, кнопку старта и показания датчиков.</label>
+<label><input type=checkbox>20–65 мин · Проверить направление колёс, тики, пороги линии и дальномер.</label>
+<label><input type=checkbox>65–130 мин · Собрать маршрут, протестировать на поле и изменить стартовую позицию.</label>
+<label><input type=checkbox>130–150 мин · Нарисовать схему с питанием и сигналами, сохранить рабочий код.</label>
+<p>После первой попытки запиши, где именно потеряны баллы. За 60 минут исправь наиболее дорогую ошибку и повтори весь маршрут с исходной позиции.</p></section><section><small>17:10 · 18:10 · 21:30</small><h2>Две задачи для тренировки</h2><h3>Точность движения</h3><p>Проедь 50 см по времени, затем по энкодерам. Отметь одну точку на корпусе и измерь отклонение от 500 мм в обоих случаях. Повтори с грузом. Проверь поворот на 90° и обратный поворот. Сравни разброс результатов.</p>
+<h3>Инспектор склада</h3><p>Разметь 4–6 зон и случайно положи в каждую 0, 1 или 2 предмета. При въезде в зону получи несколько показаний дальномера. По заранее измеренным диапазонам определи класс и запиши его в <code>zone[i]</code>. Если значение равно 1, увеличь число одиночных объектов. Выведи итог на OLED или светодиодами.</p><p>Проверь, что одна широкая метка не увеличивает индекс несколько раз. Считай вход на метку один раз и разрешай следующий подсчёт только после выхода.</p></section></article><article id="v2"><div></div><section id="power"><small>БУБА 5.2.1G · Pico 2 · 44:16<br>02:00 · 06:10 · 14:30 · 18:40</small><h2>Сначала проверь питание</h2>
+<p>Осмотри провода и полярность при отключённом питании. Сверь маркировку со своей ревизией платы. Для измерения постоянного напряжения поставь чёрный щуп в COM, красный в VΩ, выбери V⎓. Чёрный щуп держи на X13 (GND), красным касайся одной контрольной точки.</p>
+<table><tr><th>Точка</th><th>Что ожидается</th><th>Что проверить при сбое</th></tr>
+<tr><td>X3.1, выход FU1</td><td>Напряжение АКБ</td><td>Если робот не включается, проверь АКБ, разъём и предохранитель.</td></tr>
+<tr><td>X20</td><td>5 В</td><td>Преобразователь A2. Если молчат сервоприводы, проверь также питание на X11 и X12.</td></tr>
+<tr><td>X7, X14</td><td>3,3 В</td><td>Если Pico работает, а датчики нет, проверь стабилизаторы DA1 и DA2.</td></tr>
+<tr><td>X1.5, X2.5</td><td>3,3 В</td><td>При сбое энкодеров проверь также землю и сигнальные провода.</td></tr>
+<tr><td>Pico 2, контакт 39</td><td>VSYS около 4,5–5 В при штатном питании 5 В</td><td>Если работает только от USB, проверь источник питания и цепь до VSYS.</td></tr></table>
+<p>Если робот перезагружается при старте моторов, сравни напряжение на аккумуляторе, X20 и VSYS в покое и под нагрузкой. Краткую просадку мультиметр может пропустить.</p>
+<aside>Меняй подключения при снятом питании, включая USB. Прозванивай только обесточенную цепь. Амперметр включают в разрыв цепи. Подключение в режиме тока поперёк источника вызовет короткое замыкание.</aside></section>
+<section id="ide"><small>34:20 · 35:00</small><h2>Как запустить тест</h2>
+<p>В Arduino IDE 2 установи ядро Arduino-Pico от Earle F. Philhower, выбери Raspberry Pi Pico 2 и USB-кабель с передачей данных. Для первой прошивки удерживай BOOTSEL при подключении USB, затем отпусти. Выбери порт, проверь сборку и загрузи один скетч. Для текстового вывода открой монитор порта на 115200.</p>
+<p><b>Нумерация.</b> В коде 12 означает GP12. Числа рядом с разъёмами X относятся к основной плате. Обозначения контактов Pico можно сверить с <a href="https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008301-DS-1-Pico-2-Pinout.pdf">распиновкой производителя</a>.</p>
+<aside>Для Arduino Uno R3 нужна адаптация. Например, у неё нет встроенного режима INPUT_PULLDOWN, а обычный analogRead возвращает 0–1023. Не переноси на неё номера GP и пороги из урока.</aside></section>
+<section id="sb"><small>35:40 · ТЕСТ 01</small><h2>Кнопка запуска SB1</h2>
+<p>Встроенная кнопка подключена к GP12. <code>INPUT_PULLDOWN</code> удерживает вход в нуле при отпущенной кнопке. <code>digitalRead</code> считывает состояние каждые 100 мс благодаря задержке в цикле.</p>
+<pre data-name="ButtonSB1">const int BUTTON = 12;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(BUTTON, INPUT_PULLDOWN);
+}
+
+void loop() {
+  Serial.println(digitalRead(BUTTON));
+  delay(100);
+}</pre>
+<b>Результат</b> · Отпустил → 0, нажал → 1. Если значение постоянно, проверь номер GPIO, кнопку и общую землю.</section>
+<section id="pwm"><small>36:20 · 37:00 · 39:29 · ТЕСТ 02</small><h2>ШИМ на X11, GP20</h2>
+<aside>Сначала отключи сервопривод от X11. Этот тест предназначен для измерения сигнала. Для управления положением сервопривода нужен другой режим.</aside>
+<pre data-name="PulseGP20">const int PWM_PIN = 20;
+
+void setup() {
+  pinMode(PWM_PIN, OUTPUT);
+  analogWriteFreq(1000);  // частота в Гц
+  analogWriteRange(255);  // верхняя граница
+  analogWrite(PWM_PIN, 128);
+}
+
+void loop() {}</pre>
+<p>Выход продолжает выдавать импульсы после настройки. Заполнение 128/255 ≈ 50%. За период 1 мс высокий уровень держится примерно 0,5 мс. Это можно проверить осциллографом или логическим анализатором относительно GND.</p>
+<p>Так регулируют яркость светодиода или скорость мотора через драйвер. У сервопривода положение обычно задаёт длительность импульса, например 1–2 мс при 50 Гц. Уточни параметры своей модели.</p></section>
+<section id="bus"><small>39:40 · 40:20 · ТЕСТ 03</small><h2>Поиск устройств I²C</h2>
+<p>Дисплей OLED A3 и внешний датчик на X8 используют общие линии. Проверь нумерацию на разъёме. Подтяжки SDA и SCL должны идти к 3,3 В.</p>
+<table><tr><th>X8</th><th>Назначение</th><th>Подключение модуля</th></tr><tr><td>1</td><td>3,3 В</td><td>VCC совместимого модуля</td></tr><tr><td>2</td><td>Земля</td><td>GND</td></tr><tr><td>3</td><td>GP5 · тактирование</td><td>SCL</td></tr><tr><td>4</td><td>GP4 · данные</td><td>SDA</td></tr></table>
+<pre data-name="ScanI2C">#include &lt;Wire.h&gt;
+
+void setup() {
+  Serial.begin(115200);
+  Wire.setSDA(4);
+  Wire.setSCL(5);
+  Wire.begin();
+  Wire.setClock(100000);
+}
+
+void loop() {
+  Serial.println("Scan");
+  for (int a = 8; a &lt; 120; ++a) {
+    Wire.beginTransmission(a);
+    if (Wire.endTransmission() == 0) {
+      Serial.print("0x");
+      Serial.println(a, HEX);
+    }
+  }
+  delay(2000);
+}</pre>
+<p><code>Wire.begin()</code> запускает шину, <code>setClock</code> задаёт 100 кГц. Контроллер перебирает адреса 0x08–0x77. Нулевой код возврата означает, что устройство подтвердило адрес. У OLED часто встречается 0x3C или 0x3D.</p>
+<p><b>Как узнать адрес датчика.</b> Запиши список без него, обесточь плату, подключи модуль и повтори сканирование. Новый адрес принадлежит модулю. Если видишь только Scan, проверь питание, SDA/SCL, подтяжки и режим интерфейса. Два устройства с одинаковым адресом сканер не различит.</p></section>
+<section id="adc"><small>40:30 · 41:40 · 42:40 · ТЕСТ 04</small><h2>Два аналоговых датчика линии</h2>
+<p>Для модуля TCRT5000 с поддержкой 3,3 В подключи VCC к X7, GND к X10, выход AO каждого модуля к своему контакту X6. Выход DO выдаёт только два состояния.</p>
+<table><tr><th>X6</th><th>В программе</th><th>В тесте</th></tr><tr><td>GP26</td><td>A0</td><td>Левый</td></tr><tr><td>GP27</td><td>A1</td><td>Правый</td></tr><tr><td>GP28</td><td>A2</td><td>Свободный канал</td></tr></table>
+<p>Для дальномера Sharp GP2Y0A21 на слайде указано питание 5 В от X20, земля X10 или X13. Перед подключением AO к X6 проверь весь диапазон сигнала. Если он выходит за 0–3,3 В, потребуется согласование уровней.</p>
+<pre data-name="LineADC">void setup() {
+  Serial.begin(115200);
+  analogReadResolution(12);
+}
+
+void loop() {
+  int left = analogRead(A0);
+  int right = analogRead(A1);
+  Serial.print(left);
+  Serial.print("\t");
+  Serial.println(right);
+  delay(50);
+}</pre>
+<p><code>analogReadResolution(12)</code> задаёт 4096 уровней от 0 до 4095. Табуляция разделяет две кривые в Serial Plotter. Проведи над чёрной линией сначала левый датчик, затем правый. Если меняется одна кривая, проверь AO, выбранный канал и высоту второго модуля.</p>
+<h3>Калибровка</h3><p>Запиши показания каждого датчика на белом и чёрном при рабочей высоте. Введи их ниже. Начальные значения взяты из примера урока.</p>
+<div class="box"><label>Белое<input id="w" type="number" min="0" max="4095" value="3200"></label><label>Чёрное<input id="b" type="number" min="0" max="4095" value="850"></label><b id="out"></b></div>
+<p>Повтори расчёт отдельно для второго модуля. Если диапазоны на двух поверхностях пересекаются, проверь высоту и освещение. Сравни показания при выключенных и работающих моторах, чтобы заметить помехи.</p></section>
+</article><article id="v3"><div></div><section><small>41:22　·　03:00 – 22:00</small><h2>Как управлять коллекторным мотором</h2><p>Щётки и коллектор переключают ток в обмотках ротора. Редуктор снижает обороты и увеличивает момент. Если шестерня с 12 зубьями вращает шестерню с 36, получаем отношение 3 к 1. Из 6000 об/мин получается 2000.</p><p>При росте нагрузки увеличивается ток. Силу для мотора даёт драйвер, GPIO задаёт команды. Н-мост меняет направление тока, а ШИМ регулирует долю времени включения. При 1 кГц период равен 1 мс. Команда 100 из 255 даёт около 39% заполнения.</p></section><section><small>22:35 · 23:30</small><h2>Разъёмы X1 и X2</h2><table><tr><th>Контакт</th><th>X1 · мотор 1</th><th>X2 · мотор 2</th></tr><tr><td>1</td><td>OUT1 DD1</td><td>OUT1 DD2</td></tr><tr><td>2</td><td>GND</td><td>GND</td></tr><tr><td>3 · B</td><td>GP3</td><td>GP7</td></tr><tr><td>4 · A</td><td>GP2</td><td>GP6</td></tr><tr><td>5</td><td>3,3 В энкодера</td><td>3,3 В энкодера</td></tr><tr><td>6</td><td>OUT2 DD1</td><td>OUT2 DD2</td></tr></table><p>Входы IN1/IN2 драйверов идут к GP10/GP11 и GP14/GP15 соответственно. У кабеля два силовых провода и четыре провода энкодера. Сверяй номера контактов по плате. Цвета могут отличаться.</p><aside>В №4–5 другая схема. Здесь GP2 и GP3 работают как входы энкодера. Не запускай на этой разводке код движения из следующих уроков.</aside></section><section><small>24:20 · 26:00 · 27:00</small><h2>Первый запуск и функция motor()</h2><p>Подними колёса. Скетч №3 запускает первый мотор на секунду после сброса. Для второго замени пару 10, 11 в вызовах на 14, 15. Положительное и отрицательное значения меняют местами активный вход. Ноль снимает ШИМ с обоих входов. Режим остановки зависит от драйвера.</p><pre data-name="MotorTest03">void motor(int a, int b, int pwm) {
+  pwm = constrain(pwm, -255, 255);
+  if (pwm &gt; 0) {
+    analogWrite(b, 0);
+    analogWrite(a, pwm);
+  } else {
+    analogWrite(a, 0);
+    analogWrite(b, -pwm);
+  }
+}
+void setup() {
+  analogWriteFreq(1000);
+  analogWriteRange(255);
+  for (int p = 10; p &lt;= 15; p++) {
+    if (p == 12 || p == 13) continue;
+    pinMode(p, OUTPUT);
+    digitalWrite(p, LOW);
+  }
+  delay(1500);
+  motor(10, 11, 100);
+  delay(1000);
+  motor(10, 11, 0);
+}
+void loop() {}</pre></section><section><small>29:20 · 31:00 · 33:20 · 34:20 · 35:05</small><h2>Энкодер и прерывания</h2><p>Поверни первое колесо рукой. При фронте A обработчик <code>onA()</code> смотрит на B. В одном направлении счётчик растёт, в другом уменьшается. Знак проверь на своём роботе. На логическом анализаторе подключай A к CH0, B к CH1 и общую землю к GND. Силовые выходы мотора к анализатору не подключай.</p><pre data-name="Encoder03">const int pinA = 2, pinB = 3;
+volatile long ticks = 0;
+void onA() {
+  ticks += digitalRead(pinB) ? -1 : 1;
+}
+long readTicks() {
+  noInterrupts();
+  long value = ticks;
+  interrupts();
+  return value;
+}
+void setup() {
+  Serial.begin(115200);
+  pinMode(pinA, INPUT_PULLUP);
+  pinMode(pinB, INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(pinA), onA, RISING);
+}
+void loop() {
+  Serial.println(readTicks());
+  delay(100);
+}</pre><p><code>volatile</code> сообщает, что переменная меняется в обработчике. В <code>readTicks()</code> прерывания выключаются только на время копирования. Печать идёт после их включения.</p><p>×1 считает фронты A (RISING), ×2 — оба перехода A (CHANGE), ×4 — все переходы A и B. Для ×2 нужно учитывать состояние обоих каналов при определении знака. Простая замена RISING на CHANGE в этом скетче нарушит подсчёт.</p><h3>36:50 · Скорость и путь</h3><p>Пусть N = 330 тиков на оборот колеса, D = 65 мм. За 0,2 с набралось 33 тика. Тогда обороты в минуту равны 60 × 33 / (330 × 0,2) = 30. Путь колеса равен π × 65 × 33 / 330 ≈ 20,4 мм. При проскальзывании корпус пройдёт меньше.</p></section></article><article id="v4"><div></div><section><small>40:29　·　02:50 · 06:15 · 13:05</small><h2>Как робот узнаёт, что проехал 50 см</h2><aside>Схема №4–5 с драйвером TA6586. Левый мотор MA1/MA2 — GP2/GP3, правый MB1/MB2 — GP5/GP4 именно в этом порядке. Левый энкодер — GP6, правый — GP7. Сверь со схемой платы перед прошивкой.</aside>
+<h3>От запуска до одного оборота</h3><ol><li><code>motors(70)</code> подаёт примерно 27% ШИМ. Подними колёса и проверь, что оба крутятся вперёд.</li><li><code>countL()</code> и <code>countR()</code> увеличивают отдельные счётчики. Выведи значения через Serial. Прокрути каждое колесо отдельно и проверь соответствующую колонку.</li><li>Первый опыт ограничен 900 тиками или 10 секундами. Если сработало ограничение времени, проверь сигналы энкодеров.</li><li>Поставь метку и измерь число тиков за полный оборот. Для точности сделай пять оборотов и раздели итог на пять. Сохрани режим CHANGE.</li></ol></section><section><small>19:55 · 22:20 · 24:40</small><h2>Из миллиметров в тики</h2><p>За оборот колесо проходит πD. Раздели эту длину на число тиков N, чтобы узнать цену одного тика. Цель в тиках равна S × N / (πD). При диаметре 44 мм и 400 тиках на оборот путь в 500 мм занимает около 3,62 оборота.</p>
+<div class="box"><label>Диаметр, мм<input type=number id="diam" value=44></label><label>Тиков за оборот<input type=number id="ticks" value=400></label><label>Путь, мм<input type=number id="path" value=500></label><b id="dist"></b></div>
+<p>Совмести метку корпуса с нулём рулетки и сравни фактический путь с монитором порта. Если расчёт верный, а робот уезжает дальше, проверь выбег. Если погрешность растёт пропорционально пути, уточни диаметр и число тиков за оборот.</p></section><section><small>27:00 · 27:40 · 28:40 · 30:10</small><h2>MoveMotors(speed, mm)</h2><p>Вызов <code>MoveMotors(155, 260)</code> задаёт 260 мм. Для 50 см укажи 500. Функция <code>distance()</code> переводит тики левого колеса в миллиметры. Правое колесо здесь служит для диагностики. Средняя скорость равна изменению пути за интервал, делённому на его длительность. При 105 тиках за 0,5 с получится около 73 мм/с.</p><aside>Скетч стартует через 3 с после сброса. Для первого запуска подними колёса. В записи показан обратный импульс на 32 мс. В адаптации оба выхода обнуляются, поэтому выбег может отличаться. Добавлены ограничения по времени и контроль обоих счётчиков. Калькуляторы не меняют код файла.</aside><pre data-name="Distance04">// Только распиновка уроков 4 и 5. Проверь до загрузки!
+const int MA1=2, MA2=3, MB1=5, MB2=4;
+const int encL=6, encR=7;
+volatile long counterL=0, counterR=0;
+long L=0, R=0;
+void countL(){ ++counterL; }
+void countR(){ ++counterR; }
+void snapshot(){
+  noInterrupts();
+  L=counterL; R=counterR;
+  interrupts();
+}
+void resetTicks(){
+  noInterrupts();
+  counterL=counterR=0;
+  interrupts();
+}
+void drive(int a,int b,int pwm){
+  pwm=constrain(pwm,-255,255);
+  if(pwm&gt;=0){
+    analogWrite(b,0); analogWrite(a,pwm);
+  } else {
+    analogWrite(a,0); analogWrite(b,-pwm);
+  }
+}
+void setSpeed(int left,int right){
+  drive(MA1,MA2,left);
+  drive(MB1,MB2,right);
+}
+void initRobot(){
+  Serial.begin(115200);
+  analogWriteRange(255);
+  for(int p=2;p&lt;=5;p++){
+    pinMode(p,OUTPUT);
+    digitalWrite(p,LOW);
+  }
+  pinMode(encL,INPUT_PULLUP);
+  pinMode(encR,INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(encL),countL,CHANGE);
+  attachInterrupt(digitalPinToInterrupt(encR),countR,CHANGE);
+  delay(3000); // после сброса робот стартует сам
+}
+
+const float diameter=44.0, ticksPerTurn=400.0;
+float distance(){
+  return L * PI * diameter / ticksPerTurn;
+}
+bool MoveMotors(int speed,int mm){
+  if(speed&lt;=0 || mm&lt;=0) return false;
+  resetTicks();
+  unsigned long start=millis(), tL=start, tR=start;
+  long oldL=0,oldR=0;
+  setSpeed(speed,speed);
+  bool ok=false;
+  while(true){
+    snapshot();
+    unsigned long now=millis();
+    if(distance()&gt;=mm){ok=true; break;}
+    if(L!=oldL){ oldL=L; tL=now; }
+    if(R!=oldR){ oldR=R; tR=now; }
+    if(now-start&gt;=10000 || (now-tL&gt;500) ||
+       (now-tR&gt;500)) break;
+    delay(1);
+  }
+  setSpeed(0,0);
+  Serial.print(L); Serial.print(&quot; / &quot;); Serial.println(R);
+  Serial.println(distance());
+  return ok;
+}
+void setup(){
+  initRobot();
+  if(!MoveMotors(155,500)) Serial.println(&quot;STOP: check encoders&quot;);
+}
+void loop(){}</pre></section></article><article id="v5"><div></div><section><small>38:17　·　01:40 · 08:20 · 11:40 · 15:00 · 18:20</small><h2>Как научить робота ехать ровно</h2><p>Дай обоим моторам 75, проедь 1600 средних тиков и вернись с командой −75. Даже при равном ШИМ колёса могут пройти разные пути. Сравни счётчики L и R. В этой схеме оба растут независимо от направления.</p>
+<table><tr><th>Правило</th><th>Пример</th></tr><tr><td>Ошибка e = L − R</td><td>90 − 75 = 15. Левое колесо впереди.</td></tr><tr><td>Поправка u = e</td><td>Левому 75 − 15 = 60, правому 75 + 15 = 90.</td></tr><tr><td>П-регулятор</td><td>u = Kp × e. При Kp = 0,92 и e = 25 получим 23.</td></tr><tr><td>ПД-регулятор</td><td>Добавь Kd × (e − eпред). При Kd = 0,2 рост с 5 до 10 даст +1, спад с 15 до 10 даст −1.</td></tr></table><p>Если робот раскачивается, снизь Kp. Д-составляющая зависит от частоты пересчёта. В примере ниже шаг около 10 мс. Подбирай коэффициенты на своей платформе.</p></section><section><small>21:40 · 25:00 · 27:00 · 29:40</small><h2>Прямая и поворот на 90°</h2><p><code>MoveStraight(75, 1600)</code> едет вперёд. Для возврата на половину пути вызови <code>MoveStraight(-75, 800)</code>. Знак задаёт направление, второй аргумент — среднее количество тиков.</p><p>Для поворота на месте подай +75 и −75. В опыте по времени моторы работают 400 мс. В примере по энкодерам порог равен 370, а на слайде калибровки предложено начать с 390 тиков. Выставь робота по линии и измерь реальный угол. Новый порог ≈ старый × нужный угол / измеренный угол.</p>
+<div class="box"><label>Порог, тики<input type=number id="limit" value=390></label><label>Получилось, °<input type=number id="angle" value=85></label><label>Нужно, °<input type=number id="goal" value=90></label><b id="turn"></b></div><p>Повтори опыт несколько раз с одного старта, при той же скорости и на том же покрытии. Для поворота в другую сторону поменяй знаки команд.</p></section><section><small>32:20 · 35:00 · 37:40</small><h2>MoveSync() и движение по дуге</h2><p>Для дуги нужно сохранять отношение путей. Пусть a и b — модули команд. Тогда <code>e = (L × b − R × a) / max(a, b)</code>. При командах 75 и 45 и показаниях 150 и 90 оба произведения равны 6750. Ошибка нулевая, хотя колёса прошли разный путь.</p>
+<table><tr><th>Вызов</th><th>Результат при правильном направлении моторов</th></tr><tr><td>MoveSync(75,75,800)</td><td>Прямая</td></tr><tr><td>MoveSync(75,45,800)</td><td>Дуга вправо</td></tr><tr><td>MoveSync(75,-75,370)</td><td>Разворот на месте вправо на калибруемый угол</td></tr><tr><td>MoveSync(0,75,400)</td><td>Вокруг неподвижного левого колеса. Правое наберёт около 800 тиков.</td></tr></table>
+<aside>Распиновка №4–5. Автостарт через 3 с. В setup() оставлена одна прямая. Замени вызов для другого манёвра. Сначала проверь на поднятых колёсах. При остановке счётчика или превышении времени функция вернёт false.</aside><pre data-name="Sync05">// Только распиновка уроков 4 и 5. Проверь до загрузки!
+const int MA1=2, MA2=3, MB1=5, MB2=4;
+const int encL=6, encR=7;
+volatile long counterL=0, counterR=0;
+long L=0, R=0;
+void countL(){ ++counterL; }
+void countR(){ ++counterR; }
+void snapshot(){
+  noInterrupts();
+  L=counterL; R=counterR;
+  interrupts();
+}
+void resetTicks(){
+  noInterrupts();
+  counterL=counterR=0;
+  interrupts();
+}
+void drive(int a,int b,int pwm){
+  pwm=constrain(pwm,-255,255);
+  if(pwm&gt;=0){
+    analogWrite(b,0); analogWrite(a,pwm);
+  } else {
+    analogWrite(a,0); analogWrite(b,-pwm);
+  }
+}
+void setSpeed(int left,int right){
+  drive(MA1,MA2,left);
+  drive(MB1,MB2,right);
+}
+void initRobot(){
+  Serial.begin(115200);
+  analogWriteRange(255);
+  for(int p=2;p&lt;=5;p++){
+    pinMode(p,OUTPUT);
+    digitalWrite(p,LOW);
+  }
+  pinMode(encL,INPUT_PULLUP);
+  pinMode(encR,INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(encL),countL,CHANGE);
+  attachInterrupt(digitalPinToInterrupt(encR),countR,CHANGE);
+  delay(3000); // после сброса робот стартует сам
+}
+
+bool MoveSync(int spL,int spR,long enc){
+  spL=constrain(spL,-255,255);
+  spR=constrain(spR,-255,255);
+  int a=abs(spL), b=abs(spR);
+  if(enc&lt;=0 || (!a &amp;&amp; !b)) return false;
+  const float kp=0.92f, kd=0.2f;
+  float prev=0;
+  resetTicks();
+  unsigned long start=millis(), tL=start, tR=start;
+  long oldL=0,oldR=0;
+  bool ok=false;
+  while(true){
+    snapshot();
+    unsigned long now=millis();
+    if((L+R)/2&gt;=enc){ok=true; break;}
+    if(L!=oldL){ oldL=L; tL=now; }
+    if(R!=oldR){ oldR=R; tR=now; }
+    if(now-start&gt;=10000 || (a &amp;&amp; now-tL&gt;500) ||
+       (b &amp;&amp; now-tR&gt;500)) break;
+    float err=(L*(float)b-R*(float)a)/max(a,b);
+    int u=round(kp*err+kd*(err-prev));
+    prev=err;
+    int left=a ? constrain(a-u,0,255) : 0;
+    int right=b ? constrain(b+u,0,255) : 0;
+    setSpeed(spL&lt;0 ? -left:left, spR&lt;0 ? -right:right);
+    delay(10);
+  }
+  setSpeed(0,0);
+  return ok;
+}
+bool MoveStraight(int speed,long enc){
+  return MoveSync(speed,speed,enc);
+}
+void setup(){
+  initRobot();
+  if(!MoveStraight(75,800)) Serial.println(&quot;STOP: check encoders&quot;);
+}
+void loop(){}</pre></section></article><article id="v6"><div></div><section><small>02:20 · 10:30 · 14:35</small><h2>Как остановиться у метки</h2><p>В тесте <code>MoveSync(75,75,720)</code> робот едет вперёд, ждёт 500 мс и возвращается с командами −75. Сравни точку возврата после нескольких повторов. Если отключать моторы ровно на отметке, инерция добавит путь.</p>
+<p>При задании до 200 тиков в показанной версии весь путь проходит в обычном режиме, затем вызывается <code>Mstop</code> на 30 мс. Для 720 тиков сначала синхронизируют колёса на 570 тиках. На оставшихся 150 функция <code>Mtypes()</code> снижает ШИМ.</p><table><tr><th>Тики от начала торможения</th><th>ШИМ при старте с 75</th></tr><tr><td>0</td><td>75</td></tr><tr><td>50</td><td>65</td></tr><tr><td>100 и далее</td><td>55</td></tr></table><p>На первых 100 тиках команда равна <code>55 + 20 × (100 − тики) / 100</code>. Последние 50 тиков робот ползёт с минимальной рабочей скоростью. Подбери минимум под нагрузкой, иначе колёса встанут раньше цели.</p>
+<div class="box"><label>Весь путь, тики<input id="full" type="number" value="720"></label><label>Пройдено, тики<input id="gone" type="number" value="620"></label><b id="slow"></b></div></section><section><small>35:00 · 39:40 · 40:34</small><h2>Как сохранить дугу при замедлении</h2><p>Если одно колесо должно ехать вдвое медленнее, вычитание 20 из обеих команд нарушит отношение. Умножай обе команды на общий коэффициент. Для 100 и 50 в конце получишь 55 и 27,5.</p><p><code>maxSp</code> — максимум модулей команд. При нуле сразу остановись. Иначе <code>kMin = constrain(55.f / maxSp, 0.f, 1.f)</code>. Плавно уменьшай множитель от 1 до kMin. Когда одно колесо неподвижно, путь считай по второму.</p><p>Профиль задаёт базовую скорость. ПД-регулятор исправляет рассогласование энкодеров. В показанном фрагменте Kp = 1 и Kd = 10. Интегрального слагаемого здесь нет. Базовый код смотри в <a href="#v5">№5</a>.</p></section><section><small>18:40 · 22:45 · 26:50 · 30:55</small><h2>Sharp GP2Y0A21 и остановка перед кубом</h2><p>ИК-дальномер оценивает расстояние по положению отражённого пятна. Рабочий интервал в уроке — 10–80 см. Сигнал OUT идёт на A2, земля общая. Сверь питание модуля и допустимое напряжение входа Pico. Зависимость напряжения от расстояния нелинейна.</p><p>В мониторе 115200 запиши напряжения на 20, 35 и 60 см. Ниже адаптация <code>getSharp()</code> с интерполяцией только между этими точками. Замени три нуля своими вольтами. До калибровки результат −1.</p><p><code>MoveSyncCube(60,60,30)</code> ведёт оба колеса с командой 60, пока расстояние больше 30 см. Это порог начала остановки. При −1, истечении времени или достижении порога сразу вызывай остановку. Проверь выбег линейкой.</p><pre data-name="Sharp06">const float v20=0, v35=0, v60=0; // впиши замеры
+float volts(){
+  long sum=0;
+  for(int i=0;i&lt;32;i++) sum+=analogRead(A2);
+  return sum/32.f*3.3f/4095.f;
+}
+float getSharp(float v){
+  if(!(v20&gt;v35 &amp;&amp; v35&gt;v60 &amp;&amp; v60&gt;0)) return -1;
+  if(v&gt;v20 || v&lt;v60) return -1;
+  if(v&gt;=v35) return 20+15*(v20-v)/(v20-v35);
+  return 35+25*(v35-v)/(v35-v60);
+}
+void setup(){
+  Serial.begin(115200);
+  analogReadResolution(12);
+}
+void loop(){
+  float v=volts();
+  Serial.print(v,3); Serial.print(&quot; V, cm = &quot;);
+  Serial.println(getSharp(v));
+  delay(200);
+}</pre></section></article><article id="v7"><div></div><section><small>06:15 · 10:35</small><h2>Один датчик или два</h2><p>Один аналоговый датчик веди по границе. Задай цель посередине между показаниями белого и чёрного. Ошибка равна показанию минус цель. При переходе на другую кромку поменяй знак коррекции.</p><p>Для пары датчиков сначала измерь два крайних значения у каждого по отдельности. Приведи оба сигнала к шкале 0–3000, где чёрное даёт 3000. Затем вычисляй <code>err = Cal_lineL − Cal_lineR</code>.</p><table><tr><th>Датчик</th><th>Крайние значения</th><th>Сейчас</th><th>После пересчёта</th></tr><tr><td>Левый</td><td>400…3000</td><td>1700</td><td>1500</td></tr><tr><td>Правый</td><td>700…3300</td><td>2000</td><td>1500</td></tr></table><p>Без этой калибровки робот повернул бы при разнице −300, хотя стоит ровно. Для цифровых модулей с выходом 0 или 1 используй <a href="#v11">таблицу реакций №11</a>.</p></section><section><small>10:35 · 14:55 · 23:35 · 27:55</small><h2>Настройка PID_line</h2><p>Начни с <code>PID_line(65, 0.03, 0, 0)</code>. Вызов задаёт базу, Kp, Ki и Kd. Моторам передаются <code>setSpeed(speed−u, speed+u)</code>. При ошибке 400 пропорциональная поправка равна 12. Команды колёс — 53 и 77.</p>
+<p><b>P</b> возвращает к линии. Прибавляй Kp на малой скорости до появления колебаний и чуть отступи. <b>D</b> реагирует на изменение ошибки. При переходе 500 → 400 за 10 мс и Kd = 1,8 получаем −18. Суммарная поправка становится −6. При росте 300 → 400 она составила бы +30. <b>I</b> добавляй только при устойчивом смещении. Ограничь его вклад до ±32.</p><aside>В скетче время для D задано в миллисекундах, для I — в секундах. Это демонстрация расчёта без запуска моторов. A0 и A1 выбраны для примера. Введи реальные границы своих аналоговых датчиков.</aside><pre data-name="Line07">float prev=0, integral=0;
+unsigned long last=0;
+bool first=true;
+float normLine(int raw,int white,int black){
+  return constrain(3000.f*(raw-white)/(black-white),0.f,3000.f);
+}
+void PID_line(int speed,float kp,float ki,float kd){
+  unsigned long now=millis(), dt=now-last;
+  if(dt&lt;12) return;
+  last=now;
+  float l=normLine(analogRead(A0),400,3000);
+  float r=normLine(analogRead(A1),700,3300);
+  float e=l-r;
+  float d=first?0:kd*(e-prev)/dt;
+  first=false; prev=e;
+  integral=constrain(integral+ki*e*dt/1000.f,-32.f,32.f);
+  int u=round(kp*e+integral+d);
+  Serial.print(constrain(speed-u,-255,255));
+  Serial.print(&quot; &quot;);
+  Serial.println(constrain(speed+u,-255,255));
+}
+void setup(){
+  Serial.begin(115200);
+  analogReadResolution(12);
+}
+void loop(){ PID_line(65,0.03,0,0); }</pre></section><section><small>32:15 · 40:55</small><h2>Как пропустить первый перекрёсток</h2><p><code>PID_enc</code> ограничивает проезд тиками, <code>PID_T</code> — временем, <code>PID_X</code> ищет поперечную полосу после минимального пути. Перед стартом обнули энкодеры, историю ошибки и сумму регулятора.</p><p>Условие продолжения <code>while ((counterL+counterR)/2.0 &lt; enc || (Cal_lineL+Cal_lineR)/2.0 &lt; 1800)</code>. Пока хотя бы одно требование не выполнено, вызывается PID_line. Ранняя полоса игнорируется. После порога ещё нужно попасть на чёрное.</p><p>В уроке флаг z выбирает обратный импульс 21 или 70 мс. Проверь торможение на своей скорости и добавь тайм-аут на случай пропущенной полосы.</p></section></article><article id="v8"><div></div><section><small>06:35 · 11:30</small><h2>Как подключить HC-SR04</h2><table><tr><th>HC-SR04</th><th>БУБА 5.2.1G</th><th>Назначение</th></tr><tr><td>TRIG</td><td>XS2 · GP8</td><td>Импульс от Pico</td></tr><tr><td>ECHO</td><td>XS1 · GP9</td><td>Вход через согласование</td></tr><tr><td>VCC</td><td>X20 · 5 В</td><td>Для версии на 5 В</td></tr><tr><td>GND</td><td>X10 или X13</td><td>Общая земля</td></tr></table><aside>Выход ECHO на 5 В нельзя вести прямо на вход Pico 3,3 В. Проверь, есть ли на плате согласование уровней. Если его нет, используй подходящий преобразователь. Питание 3,3 В от X7 подходит только совместимой версии датчика.</aside><p>После импульса TRIG замерь длительность высокого уровня ECHO. Звук летит до стены и обратно. При 20 °C расстояние в сантиметрах равно <code>t × 0,0343 / 2</code>, где t дано в микросекундах.</p><div class="box"><label>ECHO, мкс<input type="number" id="echo" value="1166"></label><b id="cm"></b></div></section><section><small>16:25 · 26:15 · 28:50 · 31:10</small><h2>Проверка на 20 и 40 см</h2><p>Поставь датчик перпендикулярно плоской стенке. На 20 см ожидай около 1166 мкс, на 40 см — 2332 мкс. Убери стенку и проверь обработку пропуска. Мягкая поверхность или наклон могут ослабить отражение.</p><p><code>distanceCm(t)</code> сохраняет длительность в переменную по ссылке. <code>pulseIn</code> ждёт до 30 000 мкс. Если вернулся ноль или измерение за пределами 2–400 см, функция сообщает об ошибке через −1.</p><pre data-name="Echo08">const int US_TRIG=8, US_ECHO=9;
+void setup(){
+  Serial.begin(115200);
+  pinMode(US_TRIG,OUTPUT);
+  pinMode(US_ECHO,INPUT);
+  digitalWrite(US_TRIG,LOW);
+}
+float distanceCm(unsigned long &amp;t){
+  digitalWrite(US_TRIG,LOW);
+  delayMicroseconds(2);
+  digitalWrite(US_TRIG,HIGH);
+  delayMicroseconds(10);
+  digitalWrite(US_TRIG,LOW);
+  t=pulseIn(US_ECHO,HIGH,30000UL);
+  float d=t*0.0343f/2;
+  if(!t || d&lt;2 || d&gt;400) return -1;
+  return d;
+}
+void loop(){
+  unsigned long t;
+  float d=distanceCm(t);
+  int pwm=d&gt;60?145:(d&gt;35?95:0);
+  Serial.print(t); Serial.print(&quot; us, &quot;);
+  Serial.print(d); Serial.print(&quot; cm, PWM &quot;);
+  Serial.println(pwm);
+  delay(70);
+}</pre></section><section><small>21:20 · 36:05 · 41:00</small><h2>Подъезд к стене</h2><table><tr><th>Расстояние</th><th>Команда обоим моторам</th></tr><tr><td>Больше 60 см</td><td>ШИМ 145</td></tr><tr><td>Больше 35 и до 60 см</td><td>ШИМ 95</td></tr><tr><td>До 35 см или ошибка</td><td>Стоп</td></tr></table><p>Скетч выше выводит рассчитанную команду в Serial. После проверки передавай её функции управления драйверами DRV8870 своей сборки. Четвёртый тест на поле — подъезд. Сравни дистанцию при команде «стоп» с фактическим зазором после выбега.</p></section></article><article id="v9"><div></div><section><small>03:56 · 06:47 · 09:38</small><h2>OLED и BNO055 на одной шине</h2><table><tr><th>Шина I²C</th><th>X8 · 5.2.1G</th></tr><tr><td>1 • питание</td><td>3,3 В</td></tr><tr><td>2 • земля</td><td>GND</td></tr><tr><td>3 • SCL</td><td>GP5, тактирование</td></tr><tr><td>4 • SDA</td><td>GP4, данные</td></tr></table><p>OLED SSD1306 находится на A3, внешний BNO055 подключается к X8. Оба используют одну пару линий с разными адресами. Сверяй порядок контактов по маркировке. На X16 в уроке показано дублирование шины. HC-SR04 работает отдельно через TRIG и ECHO.</p><p>В Wire передавай семибитный адрес без сдвига. START начинает обмен, ACK на девятом такте подтверждает приём. Для чтения курса укажи регистр 0x1A по адресу 0x28 и запроси два байта. Младший 0x70 и старший 0x05 дают 0x0570 = 1392. Делим на 16 и получаем 87°.</p></section><section><small>12:29 · 21:02</small><h2>Как отличить ошибку обмена от шума</h2><p>В Grizzly экрану посылают NOP (0xE3). С 0x3C получается tx=0, при замене на 0x3D в демонстрации tx=5. Код ошибки зависит от реализации Wire. Проверь адрес, питание, общую землю и порядок SDA/SCL.</p><p>Этот тест рассчитан на SSD1306 и уже настроенный BNO055 в режиме выдачи углов. Если подключён только экран, ошибка чтения курса ожидаема. <code>endTransmission(false)</code> оставляет шину для повторного START. Один полученный байт вместо двух означает пропуск.</p><pre data-name="Bus09">#include &lt;Wire.h&gt;
+void setup(){
+  Serial.begin(115200);
+  Wire.setSDA(4); Wire.setSCL(5);
+  Wire.begin();
+}
+bool heading(float &amp;angle){
+  Wire.beginTransmission(0x28);
+  Wire.write(0x1A);
+  if(Wire.endTransmission(false)!=0) return false;
+  if(Wire.requestFrom((uint8_t)0x28,(size_t)2)!=2) return false;
+  int lo=Wire.read(), hi=Wire.read();
+  if(lo&lt;0 || hi&lt;0) return false;
+  angle=((hi&lt;&lt;8)|lo)/16.f;
+  return angle&lt;360;
+}
+void loop(){
+  Wire.beginTransmission(0x3C);
+  Wire.write(0xE3);
+  Serial.print(&quot;OLED tx=&quot;);
+  Serial.print(Wire.endTransmission());
+  float a;
+  Serial.print(&quot; BNO055: &quot;);
+  if(heading(a)) Serial.println(a);
+  else Serial.println(&quot;LOSS&quot;);
+  delay(200);
+}</pre></section><section><small>15:20 · 18:11 · 21:02 · 23:53</small><h2>Медиана, пропуски и переход через 0°</h2><p>Для ряда 20, 20, 80, 20, 20 среднее равно 32 см. Медиана — центральное значение отсортированной копии ряда, то есть 20 см. Храни последние пять корректных измерений. Сортируй копию, чтобы не потерять порядок поступления.</p><p>Когда реальная дистанция меняется с 20 до 40 см, медиана переключается на третьем новом отсчёте. При периоде 100 мс задержка равна 200 мс. За это время при 0,5 м/с робот проедет ещё 10 см.</p><table><tr><th>Статус</th><th>Действие в примере</th></tr><tr><td>HOLD · 100 мс</td><td>Сохраняем последнее число, пропуск в окно не пишем</td></tr><tr><td>STALE · 300 мс</td><td>Данные устарели. Запросить остановку и очистить окно</td></tr><tr><td>WARMUP</td><td>Собрать новое окно перед возобновлением</td></tr></table><p>В демонстрации STOP — запись в журнале. В роботе свяжи её с отключением тяги. Возраст считай от последнего достоверного результата.</p><p>Среднее для 359° и 1° должно быть 0°. Сложи синусы и косинусы направлений, возьми <code>atan2(Σsin, Σcos)</code> и переведи результат в градусы. Для противоположных направлений сумма векторов близка к нулю, такой курс ненадёжен.</p></section></article><article id="v10"><div></div><section><small>04:15 · 07:20 · 10:25 · 14:40</small><h2>Когда пора остановиться</h2><p>Один замер 22 см ещё не событие. Событие — третий подряд корректный замер не дальше 25 см. Каждые 70 мс обработай ровно один новый результат. Если трижды прочитать старую переменную, получишь ложное подтверждение.</p><table><tr><th>Режим</th><th>Условие и действие</th></tr><tr><td>IDLE</td><td>Нажатие SB1 начинает DRIVE и сбрасывает счётчики</td></tr><tr><td>DRIVE</td><td>Дальний замер обнуляет серию близких. Пропуск сразу запрещает тягу и сбрасывает серию</td></tr><tr><td>DRIVE → FAULT</td><td>Три пропуска подряд или истёк срок 10 с. Проверить раньше успешного завершения</td></tr><tr><td>DRIVE → BRAKE</td><td>Три близких подряд. Остановить моторы и запомнить время</td></tr><tr><td>BRAKE → DONE</td><td>Прошло 200 мс. Удерживать остановку</td></tr></table><h3>Проверь цепочку замеров</h3><p>Попробуй 22, пропуск, 22, 22. Для завершения понадобится ещё один близкий замер. Время в тренажёре идёт по шагам.</p><div class="box" id="fsm"><b id="state" aria-live="polite"></b><button>22 см</button><button>48 см</button><button>Нет эха</button><button>Заново</button></div></section><section><small>16:35 · 19:40 · 22:45</small><h2>Автомат в Serial без моторов</h2><p>Открой монитор на 115200. Отправь s для старта, n для близкого, f для дальнего, x для пропуска. Здесь символы заменяют показания дальномера. Нажатие s перезапускает опыт. В реальной программе вызывай sample только после нового измерения из №8.</p><p>В журнале сохраняй время, старое и новое состояния, причину перехода, расстояние и счётчики. Например, <code>DRIVE → BRAKE, NEAR_X3</code> объясняет, почему робот остановился у стены. Для проверки отработай штатный подъезд и старт без стены.</p><pre data-name="Stop10">enum Mode {IDLE, DRIVE, BRAKE, DONE, FAULT};
+Mode mode=IDLE;
+unsigned long startAt,brakeAt;
+int closeCount=0,miss=0;
+void sample(char c){
+  if(c==&#x27;x&#x27;){
+    closeCount=0;
+    Serial.println(&quot;STOP: LOSS&quot;);
+    if(++miss&gt;=3){ mode=FAULT; Serial.println(&quot;FAULT LOSS_X3&quot;); }
+    return;
+  }
+  miss=0;
+  closeCount=c==&#x27;n&#x27;?closeCount+1:0;
+  if(closeCount&gt;=3){
+    mode=BRAKE; brakeAt=millis();
+    Serial.println(&quot;BRAKE NEAR_X3&quot;);
+  } else {
+    Serial.print(&quot;DRIVE near=&quot;); Serial.println(closeCount);
+  }
+}
+void setup(){ Serial.begin(115200); }
+void loop(){
+  if(mode==DRIVE &amp;&amp; millis()-startAt&gt;=10000){
+    mode=FAULT; Serial.println(&quot;FAULT TIME&quot;);
+  }
+  if(mode==BRAKE &amp;&amp; millis()-brakeAt&gt;=200){
+    mode=DONE; Serial.println(&quot;DONE&quot;);
+  }
+  if(!Serial.available()) return;
+  char c=Serial.read();
+  if(c==&#x27;s&#x27;){
+    startAt=millis(); closeCount=miss=0;
+    mode=DRIVE; Serial.println(&quot;DRIVE&quot;);
+  } else if(mode==DRIVE &amp;&amp; (c==&#x27;n&#x27;||c==&#x27;f&#x27;||c==&#x27;x&#x27;)) sample(c);
+}</pre></section></article><article id="v11"><div></div><section><small>06:01 · 10:27 · 12:30</small><h2>Карта склада и линия</h2><p>Куб может находиться в A или B. Сначала едь к A. Если куб найден, сразу захватывай и возвращайся. Зона доставки находится за стартом. При движении назад точку старта нужно проехать.</p>
+<svg viewBox="0 0 360 114" role="img" aria-label="Слева направо расположены доставка, старт, A и B" width="100%"><rect width="360" height="114" rx="14" fill="#eef6f5"/><rect x="10" y="16" width="80" height="56" fill="#8be2bc"/><rect x="116" y="16" width="60" height="56" fill="#b9ddf1"/><path d="M22 44H346" stroke="#092e37" stroke-width="5"/><path d="M181 30h32l-7-7m7 7-7 7" fill="none" stroke="#007068" stroke-width="2"/><g stroke="#c47a21" fill="none" stroke-width="2"><rect x="226" y="29" width="30" height="30"/><rect x="301" y="29" width="30" height="30"/></g><g text-anchor="middle" fill="#092e37" font-size="14" font-weight="600"><text x="50" y="95">Доставка</text><text x="146" y="95">Старт</text><text x="241" y="95">A</text><text x="316" y="95">B</text></g></svg>
+<p>В этой сборке по центру оба датчика видят чёрное. Для твоих цифровых датчиков на A0 и A2 можно читать <code>digitalRead(A0)</code> и <code>digitalRead(A2)</code>. Проверь по отдельности, что на чёрном каждый даёт 1, на белом 0. Это адаптация для твоей сборки.</p><table><tr><th>Левый</th><th>Правый</th><th>Действие вперёд</th></tr><tr><td>1</td><td>1</td><td>Прямо</td></tr><tr><td>1</td><td>0</td><td>Довернуть влево</td></tr><tr><td>0</td><td>1</td><td>Довернуть вправо</td></tr><tr><td>0</td><td>0</td><td>Остановиться. При длительной потере перейти в FAULT</td></tr></table><aside>Если линия проходит между датчиками и оба видят белое в центре, эта таблица не подходит. Проверь геометрию до запуска. Для заднего хода проверь знак коррекции отдельно.</aside></section><section><small>14:53 · 16:15 · 19:19</small><h2>Как проверить позицию A или B</h2><p>Остановись, дождись успокоения корпуса и получи три новых замера. Два попадания в диапазон подтверждают куб. Пропуск не даёт голоса. Для тренировки ниже выбран диапазон 8–12 см. На поле измерь расстояние до реального куба и подстрой границы.</p><div class="box"><label>От, см<input type="number" step="any" id="c0" value="8"></label><label>До, см<input type="number" step="any" id="c1" value="12"></label><label>Замер 1<input type="number" step="any" id="c2" value="9"></label><label>Замер 2<input type="number" step="any" id="c3" value="38"></label><label>Замер 3<input type="number" step="any" id="c4" value="10"></label><b id="vote" aria-live="polite"></b></div><p>Очисти поле замера для имитации пропуска. В тренажёре при недостатке данных для решения предусмотрен повтор. Это дополнительная проверка от ложного «пусто».</p></section><section><small>23:45 · 28:11 · 37:03 · 41:29</small><h2>От поиска до разгрузки</h2><table><tr><th>Состояние</th><th>Что делает программа</th></tr><tr><td>TO_A, TO_B</td><td>Ведёт по линии до нужной отметки. Проверяет энкодеры и время</td></tr><tr><td>SCAN_A, SCAN_B</td><td>Сбрасывает голоса перед каждой точкой. Если A пуста, едет к B. Если обе пусты, EMPTY</td></tr><tr><td>CAPTURE</td><td>Закрывает два крюка. В демонстрации на захват отведено 900 мс</td></tr><tr><td>DELIVER</td><td>Движется назад по линии. Учитывает путь от выбранной точки до зоны доставки</td></tr><tr><td>DONE, EMPTY, FAULT</td><td>Останавливает моторы. В журнале сохраняется причина</td></tr></table><p>В записи при разгрузке левый и правый сервоприводы получают 135° и 45°. Сначала отдельно проверь пределы хода своих крюков. В журнале ищи FOUND_A или FOUND_B, затем GRIP_CLOSED и RELEASE_IN_ZONE. После финиша проверь глазами, что весь куб в зелёной зоне и колёса стоят.</p>
+<h3>Прогон сценариев без шасси</h3><p>Отправь a, b или e в Serial на 115200. Скетч проверяет развилки на тестовых массивах. −1 означает пропуск. Для физического робота нужны отдельные функции движения, замера, захвата и выгрузки.</p><pre data-name="Courier11">int scanCube(const int cm[3]){
+  int yes=0,no=0;
+  for(int i=0;i&lt;3;i++){
+    if(cm[i]&lt;2 || cm[i]&gt;400) continue;
+    if(cm[i]&gt;=8 &amp;&amp; cm[i]&lt;=12) ++yes;
+    else ++no;
+  }
+  return yes&gt;=2?1:(no&gt;=2?0:-1);
+}
+void setup(){ Serial.begin(115200); }
+void loop(){
+  if(!Serial.available()) return;
+  char c=Serial.read();
+  if(c!=&#x27;a&#x27; &amp;&amp; c!=&#x27;b&#x27; &amp;&amp; c!=&#x27;e&#x27;) return;
+  const int hit[]={9,-1,10}, empty[]={35,36,37};
+  Serial.println(&quot;TO_A -&gt; SCAN_A&quot;);
+  int r=scanCube(c==&#x27;a&#x27;?hit:empty);
+  if(r==0){
+    Serial.println(&quot;TO_B -&gt; SCAN_B&quot;);
+    r=scanCube(c==&#x27;b&#x27;?hit:empty);
+  }
+  if(r&lt;0) Serial.println(&quot;FAULT: check sensor&quot;);
+  else if(!r) Serial.println(&quot;EMPTY&quot;);
+  else Serial.println(&quot;CAPTURE -&gt; DELIVER -&gt; DONE&quot;);
+}</pre></section></article><article id="v12"><div></div>
+<section><small>02:30 · 16:18</small><h2>Соревновательная стратегия</h2>
+<p>Прочитай критерии и выпиши, за какие действия дают баллы. Отметь условия старта, финиша и запреты. Выбери короткий маршрут, который можешь повторить стабильно. Бонусные действия добавляй в копию рабочей программы.</p>
+<h3>Для каждого этапа задай проверяемое условие</h3>
+<table><tr><th>Этап</th><th>Как проверить на примере курьера</th></tr>
+<tr><td>Старт</td><td>До команды моторы стоят. Одно нажатие запускает один заезд.</td></tr>
+<tr><td>Путь</td><td>Обнули отсчёт. Проверь знак коррекции на коротком участке.</td></tr>
+<tr><td>Выбор</td><td>Куб в A → захват. A пуста → проверить B. Нет достоверных данных → остановка.</td></tr>
+<tr><td>Финиш</td><td>Куб полностью в зоне, робот остановился. Проверь повторно с допустимым смещением старта.</td></tr></table>
+<p>Прогони отдельно датчик, привод и один участок. Затем собери маршрут. Для тренировки используй <a href="#v10">автомат остановки</a> и <a href="#v11">поиск груза</a>.</p></section>
+<section><small>19:45 · 23:12 · 24:15</small><h2>Где искать ошибку</h2>
+<p>Найди первый шаг, где наблюдение расходится с ожиданием. За один прогон меняй один параметр.</p>
+<ol><li>Проверь питание, загруженную версию и событие старта.</li><li>Выведи сырое показание датчика. Проверь единицы и знак.</li><li>Выведи порог, состояние и команду моторам. Если сигнал изменился, а перехода нет, проверь условие.</li><li>Если команда есть, но движения нет, проверь привод и механику.</li></ol>
+<h3>Как выбрать порог по серии замеров</h3>
+<p>На слайде белое даёт 180–240, чёрное 720–820. Взяты ближайшие границы двух диапазонов. Порог равен (240 + 720) / 2 = <b>480</b>. Значение 765 попадает на чёрное. Если диапазоны перекрываются, проверь высоту и освещение, затем повтори замеры.</p>
+<aside>Пример дан для шкалы 0–1023. Для 12-битного АЦП измерь границы заново. Если цифровой датчик уже выдаёт 0 или 1, сравнивать его с 480 бессмысленно.</aside></section>
+<section><small>05:57 · 08:06 · 09:24 · 12:51</small><h2>Если выданный робот не едет</h2>
+<p>Во время разрешённой отладки сохрани код и проверь один узел коротким тестом. Зафиксируй время, шифр, место, команду и наблюдаемый результат. Сообщи дежурному и попроси технического специалиста проверить оборудование.</p>
+<aside>«В 10:05 запустил тест. Команда на оба мотора есть, M1 вращается, M2 стоит. Прошу зафиксировать время обращения и проверить привод».</aside>
+<p>В учебном примере от обращения в 10:08 до восстановления в 10:14 прошло шесть минут. Не рассчитывай на автоматическую компенсацию. Уточни у ответственного, как оформляют перерыв. Не паяй выданную плату самостоятельно.</p></section>
+<section><small>26:39 · 30:06</small><h2>Последние десять минут</h2>
+<p>Отметки действуют до перезагрузки страницы.</p>
+<label><input type="checkbox">Сверил файл на компьютере с загруженной версией.</label>
+<label><input type="checkbox">Проверил старт, движение и безопасную остановку.</label>
+<label><input type="checkbox">Сохранил программу для сдачи в требуемом месте.</label>
+<label><input type="checkbox">Уточнил порядок передачи робота и команды старта.</label>
+<p>По разбору вебинара в карантине не меняют программу и конструкцию. На попытке запускают по команде и не вмешиваются в заезд. При сбое обращаются к ответственному.</p>
+<h3>Если балл вызывает вопрос</h3><p>Назови конкретный критерий и наблюдаемый факт. Уточни до окончания оценки, можно ли свериться с записью полигона. После объявления первичных баллов узнай, какой пункт не засчитан. Для апелляции проверь срок, форму и канал у организаторов.</p>
+<aside>Это конспект учебного разбора. Порядок сдачи, карантина, компенсации времени и апелляции сверяй с документами своего этапа.</aside></section></article><article id="pins"><div></div><section><small>Сводная таблица · 02–11</small><h2>Что куда подключать</h2><aside>Сначала найди на схеме своей платы входы драйвера. GP2–GP5 в двух наборах примеров выполняют разные функции. Меняй проводку с отключёнными аккумулятором и USB.</aside>
+<table><tr><th>Узел</th><th>№2–3 · БУБА</th><th>№4–5 · по скетчам</th></tr>
+<tr><td>Мотор 1 / левый</td><td>GP10, GP11 → драйвер → X1</td><td>GP2, GP3 → TA6586</td></tr>
+<tr><td>Мотор 2 / правый</td><td>GP14, GP15 → драйвер → X2</td><td>GP5, GP4 → TA6586</td></tr>
+<tr><td>Энкодер 1</td><td>GP2, GP3</td><td>GP6</td></tr><tr><td>Энкодер 2</td><td>GP6, GP7</td><td>GP7</td></tr>
+<tr><td>Кнопка SB1</td><td>GP12</td><td>—</td></tr><tr><td>OLED / X8</td><td>GP4 SDA, GP5 SCL</td><td>—</td></tr><tr><td>X6 · аналоговые входы</td><td>GP26–28 / A0–A2</td><td>—</td></tr><tr><td>X11 · сигнал</td><td>GP20</td><td>—</td></tr><tr><td>Питание</td><td>X7, X14 — 3,3 В<br>X20 — 5 В<br>X10, X13 — GND</td><td>—</td></tr></table><p>Прочерк означает, что эти подключения не указаны в разобранных примерах №4–5. Для датчиков открой <a href="#v2">№2</a>, для шестиконтактного кабеля — <a href="#v3">№3</a>.</p><h3>№8 · HC-SR04</h3><table><tr><th>HC-SR04</th><th>БУБА 5.2.1G</th><th>Назначение</th></tr><tr><td>TRIG</td><td>XS2 · GP8</td><td>Импульс от Pico</td></tr><tr><td>ECHO</td><td>XS1 · GP9</td><td>Вход через согласование</td></tr><tr><td>VCC</td><td>X20 · 5 В</td><td>Для версии на 5 В</td></tr><tr><td>GND</td><td>X10 или X13</td><td>Общая земля</td></tr></table><aside>Выход ECHO на 5 В нельзя вести прямо на вход Pico 3,3 В. Проверь, есть ли на плате согласование уровней. Если его нет, используй подходящий преобразователь. Питание 3,3 В от X7 подходит только совместимой версии датчика.</aside><h3>№9 · I²C</h3><table><tr><th>Шина I²C</th><th>X8 · 5.2.1G</th></tr><tr><td>1 • питание</td><td>3,3 В</td></tr><tr><td>2 • земля</td><td>GND</td></tr><tr><td>3 • SCL</td><td>GP5, тактирование</td></tr><tr><td>4 • SDA</td><td>GP4, данные</td></tr></table><p>OLED SSD1306 находится на A3, внешний BNO055 подключается к X8. Оба используют одну пару линий с разными адресами. Сверяй порядок контактов по маркировке. На X16 в уроке показано дублирование шины. HC-SR04 работает отдельно через TRIG и ECHO.</p><p>№6 · Sharp OUT → A2. В скетче №7 правый датчик линии использует A1. Если перенесёшь его на A2, Sharp потребуется другой свободный аналоговый вход. GP4 и GP5 заняты моторами в №4–5, поэтому код шины из №9 с той схемой несовместим.</p></section></article><footer>По слайдам и демонстрациям вебинаров №1–12 ROBO MASTER. Таймкоды указывают на кадры в записях. Скетчи адаптированы для отдельных запусков, на роботе не испытаны. Расчёты и подсказки для отладки дополняют материал занятий.</footer></div></main><script>
+
+const el=id=>document.getElementById(id);
+function calc(){let [w,b]=['w','b'].map(id=>el(id).valueAsNumber);el('out').textContent=![w,b].every(v=>Number.isInteger(v)&&v>=0&&v<=4095)?'Введи целые числа от 0 до 4095':w==b?'Значения совпали. Проверь датчик.':'Порог = ('+w+' + '+b+') / 2 = '+(w+b)/2+'. Чёрное при значении '+(b<w?'ниже':'выше')+' порога.'}
+el('w').oninput=el('b').oninput=calc;calc();
+
+function compute(ids,out,fn){
+ const fields=ids.split(' ').map(el);
+ const run=()=>{let v=fields.map(f=>f.valueAsNumber);el(out).textContent=v.every(n=>n>0&&isFinite(n))?fn(...v):'Введи положительные значения'};
+ fields.forEach(f=>f.oninput=run);run()
+}
+compute('diam ticks path','dist',(d,n,s)=> (Math.PI*d/n).toFixed(4)+' мм/тик　·　'+(s/(Math.PI*d)).toFixed(2)+' об.　·　Порог '+Math.ceil(s*n/(Math.PI*d))+' тиков')
+compute('limit angle goal','turn',(n,a,g)=>'Попробуй порог '+Math.round(n*g/a)+' тиков')
+const all=sel=>[...document.querySelectorAll(sel)];
+for(let a of all('article')){
+ let links=a.firstElementChild;
+ a.querySelectorAll('section').forEach((s,i)=>{
+ s.id=a.id+'-'+i;
+ let link=document.createElement('a'); link.href='#'+s.id; link.textContent=s.querySelector('h2').textContent;
+ if(a.id!='pins')links.append(link);
+ s.querySelector('small').prepend(a.id=='pins'?'':'№'+a.id.slice(1)+'　·　');
+ })
+}
+function render(){
+ let id=location.hash.slice(1).split('-')[0];
+ if(!/^(v([1-9]|1[012])|pins)$/.test(id))id='v1';
+ let term=el('q').value.trim().toLowerCase(), count=0;
+ for(let a of all('article')){
+ a.firstElementChild.hidden=!!term;
+ a.firstElementChild.style.display=term?'none':'flex';
+ let found=false;
+ for(let s of a.querySelectorAll('section')){
+ s.hidden=term?!s.textContent.toLowerCase().includes(term):a.id!=id;
+ if(!s.hidden){count++;found=true}
+ }
+ a.hidden=!found;
+ }
+ el('none').hidden=!!count;
+ all('nav a').forEach(a=>a.classList.toggle('active',!term&&a.hash=='#'+id))
+}
+if(matchMedia('(max-width:370px)').matches) el('q').placeholder='Поиск';const nav=document.querySelector('nav'), menu=el('menu');
+function toggleMenu(show){
+ nav.classList.toggle('open',show);
+ menu.setAttribute('aria-expanded',String(show));
+ menu.textContent=show?'Закрыть':'☰ Уроки';
+ nav.scrollTop=0
+}
+
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
+const dialog=el('catalog'), grid=el('tiles'), rail=el('rail'),hero=document.querySelector('header');
+const icon=d=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+d+'"/></svg>';
+const four=icon('M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z');
+el('deck').innerHTML=four+'Все уроки';
+const paths=['M5 21V3m0 1q4-3 8 0t7 0v10q-3 3-7 0t-8 0','M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3','M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0M12 3v6m0 6v6M3 12h6m6 0h6','M3 6v12m18-12v12M6 12h12m-9-3-3 3 3 3m6-6 3 3-3 3','M5 20v-6a6 6 0 0 1 6-6h9m-5-5 5 5-5 5','M3 18a10 10 0 1 1 18 0M12 15l5-7M6 14H4m16 0h-2M12 5v2','M2 13h4l3-9 5 16 3-9 2 2h3','M5 10v4m4-8q5 6 0 12m4-15q9 9 0 18m4-19q10 10 0 20','M4 3v18m8-18v18m8-18v18M1 7h6m2 9h6m2-7h6','M3 3h7v6H3zM14 15h7v6h-7zM10 6h8v6m-3-3 3 3 3-3M14 18H6v-6','M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M8 5l9 5','M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 12l8-8'];
+const items=all('nav a');
+let origin=null;
+function choose(a,source){
+ origin=source.getBoundingClientRect();
+ if(dialog.open)dialog.close();
+ navigateTo(a.hash);
+}
+items.slice(0,12).forEach((a,i)=>{
+ let b=document.createElement('button');b.className='tile';b.style.setProperty('--h',[198,228,260,175,207,323,257,185,225,279,25,155][i]);
+ b.innerHTML=icon(paths[i])+'<em>'+a.firstElementChild.textContent+'</em>'+a.lastChild.textContent;
+ b.onclick=()=>choose(a,b);grid.append(b);
+});
+el('wiring').onclick=()=>choose(items[12],el('wiring'));
+el('closeGrid').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
+dialog.onclose=()=>{document.documentElement.style.overflow='';menu.setAttribute('aria-expanded','false')};
+function openGrid(){
+ all('.tile').forEach((b,i)=>b.setAttribute('aria-current',items[i].classList.contains('active')));
+ dialog.showModal();document.documentElement.style.overflow='hidden';menu.setAttribute('aria-expanded','true');
+ dialog.scrollTop=0;
+ const sel=dialog.querySelector('[aria-current=true]');
+ if(sel&&sel.getBoundingClientRect().bottom>dialog.getBoundingClientRect().bottom)sel.scrollIntoView({block:'nearest'});
+}
+menu.onclick=el('deck').onclick=openGrid;
+let motion;
+function glide(){
+ let a=nav.querySelector('.active');
+ if(!a||!nav.offsetWidth||!a.offsetWidth){rail.hidden=true;return}
+ const y=a.offsetTop,x=a.offsetLeft,h=a.offsetHeight;
+ const from=rail.hidden?y:rail.offsetTop;
+ const was=rail.hidden;rail.hidden=false;
+ Object.assign(rail.style,{top:y+'px',left:x+'px',width:a.offsetWidth+'px',height:h+'px'});
+ if(!reduce.matches&&!was&&from!==y){
+ motion?.cancel();
+ let d=from-y;
+ motion=rail.animate([{transform:'translateY('+d+'px)'},{transform:'translateY('+d*.44+'px) scale(.96,'+Math.min(1.95,1+Math.abs(d)/240)+')',offset:.34},{transform:'translateY('+(-Math.sign(d)*3)+'px) scale(1.02,.96)',offset:.75},{transform:'none'}],{duration:480,easing:'cubic-bezier(.27,.7,.25,1)'});
+ }
+}
+function reveal(oldIndex){
+ glide();
+ const source=origin;origin=null;
+ if(reduce.matches||!previous||resume&&oldIndex===-1)return;
+ const s=document.querySelector('article:not([hidden]) section:not([hidden])');
+ if(!s)return;
+ const r=s.getBoundingClientRect();
+ const x=source?source.left+source.width/2-r.left-r.width/2:0;
+ const y=source?source.top+source.height/2-r.top-Math.min(210,r.height/2):12;
+ s.style.transformOrigin='50% '+Math.min(210,r.height/2)+'px';const start=source?'translate('+x+'px,'+y+'px) scale('+Math.min(.5,source.width/r.width)+','+Math.min(.45,source.height/r.height)+')':'translate('+((oldIndex<0?0:Math.sign(current-oldIndex))*34)+'px,9px) scale(.98)';
+ s.animate([{transform:start,filter:'blur(11px)',opacity:.28},{filter:'blur(0px)',opacity:1,offset:.77},{transform:'none',opacity:1,filter:'blur(0px)'}],{duration:source?595:400,easing:'cubic-bezier(.2,.8,.22,1)'});
+}
+const seen=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(!e.isIntersecting)return;
+ seen.unobserve(e.target);
+ if(!reduce.matches&&!(resume&&e.target.id===initial.id)&&!e.target.getAnimations().length)e.target.animate([{opacity:.15,filter:'blur(8px)',transform:'translateY(15px) scale(.985)'},{opacity:1,filter:'blur(0)',transform:'none'}],{duration:440,easing:'ease-out'});
+}),{rootMargin:'35px'});
+all('section').forEach(s=>seen.observe(s));
+addEventListener('resize',glide);
+let frame=0;
+function depth(x,y){
+ const style=document.documentElement.style;
+ for(const [k,v] of Object.entries({bx:x*12,by:y*8,ry:x*1.35,rx:-y*1.5}))style.setProperty('--'+k,v+(k[0]==='r'?'deg':'px'));
+}
+document.addEventListener('pointermove',e=>{
+ if(!fine.matches||reduce.matches||frame)return;
+ frame=requestAnimationFrame(()=>{
+ frame=0;depth(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1);
+ const p=e.target.closest('section,header,nav,dialog,.deck');
+ if(p){const r=p.getBoundingClientRect();p.style.setProperty('--lx',e.clientX-r.left+'px');p.style.setProperty('--ly',e.clientY-r.top+'px')}
+ });
+},{passive:true});
+document.documentElement.onpointerleave=()=>depth(0,0);
+
+const reader=el('reader'), saved=el('saved'), nextBtn=el('forward'), backBtn=el('backward');
+const markIcon=icon('M6 4Q6 3 8 3H16Q18 3 18 5V21L12 17L6 21Z');
+const storeKey='vsosh.practice.'+location.pathname.replace(/(?:index|lessons)\.html$/,'');
+function readData(name,fallback){try{return JSON.parse(localStorage.getItem(storeKey+name))??fallback}catch{return fallback}}
+function writeData(name,data){try{localStorage.setItem(storeKey+name,JSON.stringify(data));return true}catch{return false}}
+const stored=readData('marks',[]);
+let savedIds=Array.isArray(stored)?stored.filter(id=>el(id)?.tagName==='SECTION'):[];
+let lastRead=readData('position',null), current=-1, reading=false, pending=0, toastTimer, saveTimer;
+function notifyUser(msg){
+ clearTimeout(toastTimer);el('note').textContent=msg;
+ if(!reduce.matches)el('note').animate([{opacity:0,translate:'0 12px'},{opacity:1,translate:'0 0'}],{duration:230});
+ toastTimer=setTimeout(()=>el('note').textContent='',1900);
+}
+function refreshSaved(){
+ el('savedBtn').classList.toggle('has',!!savedIds.length);
+ el('savedBtn').innerHTML=markIcon+'<span>Закладки'+(savedIds.length?' · '+savedIds.length:'')+'</span>';
+}
+function updateReading(){
+ pending=0;
+ if(current<0||!reading||el('q').value.trim()||saved.open||dialog.open)return;
+ const article=el(items[current].hash.slice(1)),rect=article.getBoundingClientRect();
+ const mobile=matchMedia('(max-width:800px)').matches;
+ const top=mobile?nav.offsetHeight+16:reader.offsetHeight+20;
+ const end=innerHeight-(mobile?85:15);
+ const pct=rect.bottom<=end+1?100:Math.max(0,Math.min(99,Math.round((top-rect.top)/Math.max(1,rect.height-(end-top))*100)));
+ el('percent').textContent=pct+'%';el('fill').style.transform='scaleX('+pct/100+')';
+ const arr=[...article.querySelectorAll('section')];
+ let pos=arr[0];
+ for(const a of arr)if(a.getBoundingClientRect().top<=top+12)pos=a;
+ const box=pos.getBoundingClientRect();
+ 
+ lastRead={id:pos.id,ratio:Math.max(0,Math.min(.99,(top-box.top)/box.height)),atTop:scrollY<20};
+ clearTimeout(saveTimer);saveTimer=setTimeout(()=>writeData('position',lastRead),250);
+}
+function queueRead(){if(!pending)pending=requestAnimationFrame(updateReading)}
+addEventListener('scroll',queueRead,{passive:true});addEventListener('resize',queueRead);
+addEventListener('pagehide',()=>{if(lastRead)writeData('position',lastRead)});
+function setReader(){
+ let was=current;
+ current=items.findIndex(a=>a.classList.contains('active'));
+ const searching=current<0;
+ backBtn.disabled=current<=0;nextBtn.disabled=searching||current>=items.length-1;
+ el('readerNo').textContent=searching?'Поиск':current===12?'Справочник':String(current+1).padStart(2,'0')+' / 12';
+ el('readerName').textContent=searching?'К списку уроков':items[current].lastChild.textContent;
+ el('percent').textContent='';el('fill').style.transform='scaleX(0)';
+ if(current!==was&&!reduce.matches)el('readerName').animate([{opacity:.1,translate:'0 6px'},{opacity:1,translate:'0 0'}],{duration:330});
+ reading=true;queueRead();
+}
+backBtn.innerHTML=icon('M15 5l-7 7 7 7');nextBtn.innerHTML=icon('M9 5l7 7-7 7');
+backBtn.onclick=()=>navigateTo(items[current-1].hash);
+nextBtn.onclick=()=>navigateTo(items[current+1].hash);
+el('jump').onclick=()=>{if(current<0)openGrid();else scrollTo({top:0,behavior:reduce.matches?'instant':'smooth'})};
+all('section').forEach(section=>{
+ let btn=document.createElement('button');btn.className='saveHere';btn.innerHTML=markIcon;
+ const state=()=>{
+  const active=savedIds.includes(section.id);
+  btn.setAttribute('aria-pressed',String(active));btn.title=active?'Убрать из закладок':'Добавить в закладки';
+  btn.setAttribute('aria-label',btn.title+' · '+section.querySelector('h2').textContent)
+ };
+ btn.onclick=()=>{
+  let adding=!savedIds.includes(section.id);
+  savedIds=adding?[section.id,...savedIds]:savedIds.filter(id=>id!==section.id);
+  const ok=writeData('marks',savedIds);
+  state();refreshSaved();notifyUser(!ok?'Хранение доступно только до закрытия страницы':adding?'Раздел в закладках':'Закладка удалена');
+  if(!reduce.matches)btn.querySelector('svg').animate([{transform:'scale(.64)'},{transform:'scale(1.38) rotate(-8deg)'},{transform:'none'}],{duration:410})
+ };
+ section.prepend(btn);state()
+});
+refreshSaved();
+el('savedBtn').onclick=()=>{
+ const list=el('savedList');list.replaceChildren();
+ function row(id){
+  const a=document.createElement('a'),n=document.createElement('b');
+  n.textContent=id.startsWith('pins')?'↗':id.split('-')[0].slice(1).padStart(2,'0');
+  a.href='#'+id;a.append(n,el(id).querySelector('h2').textContent);list.append(a);
+  a.onclick=e=>{e.preventDefault();saved.close();if(location.hash===a.hash)go();else location.hash=a.hash};
+  return a;
+ }
+ if(lastRead&&el(lastRead.id)){
+  let t=document.createElement('small');t.textContent='Место чтения';list.append(t);
+  row(lastRead.id).className='last';
+ }
+ let t=document.createElement('small');t.textContent='Сохранённые разделы';list.append(t);
+ savedIds.forEach(row);
+ if(!savedIds.length){let p=document.createElement('p');p.textContent='Нажми значок закладки в углу нужного раздела. Он появится здесь.';list.append(p)}
+ saved.showModal();document.documentElement.style.overflow='hidden';saved.scrollTop=0
+};
+el('closeSaved').onclick=()=>saved.close();
+saved.onclose=()=>document.documentElement.style.overflow='';
+saved.onclick=e=>{if(e.target===saved&&e.clientY<saved.getBoundingClientRect().top)saved.close()};
+all('.tile').forEach((b,i)=>b.style.setProperty('--stagger',(i%4*32+Math.floor(i/4)*47)+'ms'));
+document.addEventListener('pointerdown',e=>{
+ if(reduce.matches)return;
+ const b=e.target.closest('button:not(:disabled),article>div a');if(!b||b.id==='jump')return;
+ const r=b.getBoundingClientRect(),size=Math.max(r.width,r.height)*2.1;
+ const ring=document.createElement('span');ring.className='wave';
+ Object.assign(ring.style,{width:size+'px',height:size+'px',left:e.clientX-r.left-size/2+'px',top:e.clientY-r.top-size/2+'px'});
+ b.append(ring);ring.animate([{transform:'scale(.04)',opacity:1},{transform:'scale(1)',opacity:0}],{duration:520,easing:'ease-out'}).onfinish=()=>ring.remove()
+});
+addEventListener('keydown',e=>{
+ if(dialog.open||saved.open||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||current<0||e.target.closest('input,textarea,select,pre,button,[contenteditable]'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();(e.key==='ArrowRight'?nextBtn:backBtn).click()}
+});
+
+const initial=lastRead;
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+const reloadPage=performance.getEntriesByType('navigation')[0]?.type==='reload';
+const resume=initial&&el(initial.id)?.tagName==='SECTION'&&(!location.hash||(reloadPage||new URLSearchParams(location.search).has("resume"))&&location.hash.split('-')[0]==='#'+initial.id.split('-')[0])&&(!initial.atTop||!initial.id.startsWith('v1-'));
+if(resume)history.replaceState(null,'','#'+initial.id.split('-')[0]);
+let previous='';
+function go(){
+ if(parent!==window)parent.postMessage({lesson:location.hash},location.origin==="null"?"*":location.origin);
+ const next=location.hash.split('-')[0];
+ const oldIndex=current;const change=next!==previous || !!el('q').value;
+ previous=next;
+ if(nav.classList.contains('open'))toggleMenu(false);
+ 
+
+ el('q').value='';render();setReader();
+ let target=el(location.hash.slice(1));
+ if(target?.tagName=='SECTION')target.scrollIntoView({behavior:!change&&!matchMedia('(prefers-reduced-motion: reduce)').matches?'smooth':'instant'});
+ else window.scrollTo(0,0);if((change||origin)&&target?.tagName!=='SECTION')reveal(oldIndex);else glide()
+}
+addEventListener('message',ev=>{
+ if(ev.source!==parent||!/^#v([1-9]|1[012])$/.test(ev.data?.openLesson))return;
+ for(const d of document.querySelectorAll('dialog[open]'))d.close();
+ navigateTo(ev.data.openLesson)
+});
+window.onhashchange=go;el('q').oninput=()=>{render();setReader();glide();window.scrollTo(0,0)};
+function navigateTo(hash){
+ if(location.hash!==hash)history.pushState(null,'',hash);
+ go();
+}
+all('a[href^="#"]').forEach(a=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();navigateTo(a.hash)});
+go();
+if(resume){
+ reading=false;
+ addEventListener('load',()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  const a=el(initial.id),box=a.getBoundingClientRect();
+  const top=matchMedia('(max-width:800px)').matches?nav.offsetHeight+16:reader.offsetHeight+20;
+  scrollTo(0,initial.atTop?0:scrollY+box.top+initial.ratio*box.height-top);
+  reading=true;queueRead();notifyUser('Продолжаем с места остановки');
+ })),{once:true});
+}
+for(const p of document.querySelectorAll('pre')){
+
+for(const label of ['Копировать','Скачать .ino']){let btn=document.createElement('button');btn.textContent=label;p.before(btn);btn.onclick=async()=>{if(label.startsWith('К')){try{await navigator.clipboard.writeText(p.textContent);btn.textContent='Скопировано'}catch{getSelection().selectAllChildren(p);btn.textContent='Выделено · Скопируй'}}else{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([p.textContent],{type:'text/plain'}));a.download=p.dataset.name+'.ino';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}}}}
+
+function live(ids,fn){
+ const fields=ids.split(' ').map(el);
+ const run=()=>fn(...fields.map(f=>f.valueAsNumber));
+ fields.forEach(f=>f.oninput=run);run()
+}
+live('full gone',(n,x)=>el('slow').textContent=!(n>0&&x>=0)?'Проверь значения':x>=n?'Стоп':n<=200||x<n-150?'Основной ход · ШИМ 75':'Торможение · ШИМ '+Math.max(55,75-(x-n+150)*.2).toFixed(1))
+live('echo',t=>{let d=t*.01715;el('cm').textContent=d>=2&&d<=400?d.toFixed(1)+' см':'Нет достоверного расстояния'})
+live('c0 c1 c2 c3 c4',(a,b,...x)=>{
+ let v=x.filter(d=>d>=2&&d<=400),n=v.filter(d=>d>=a&&d<=b).length;
+ el('vote').textContent=!(a>=2&&b>=a&&b<=400)?'Проверь границы от 2 до 400 см':n+' из 3 · '+(n>=2?'Куб найден → CAPTURE':v.length-n>=2?'Пусто → проверить B или завершить':'Повтори измерения')
+})
+let near=0,loss=0,mode='DRIVE',ms=0;
+function tick(i){
+ if(i===3){ms=near=loss=0;mode='DRIVE'}
+ else if(mode==='BRAKE'){ms+=200;mode='DONE'}
+ else if(mode==='DRIVE'){
+ ms+=70;near=i===0?near+1:0;loss=i===2?loss+1:0;
+ if(loss>=3||ms>=10000)mode='FAULT';else if(near>=3)mode='BRAKE'
+ }
+ el('state').textContent=ms+' мс · '+mode+' · близких '+near+' · пропусков '+loss+' · '+(mode==='DRIVE'&&!loss&&ms?'ход':'стоп');
+ all('#fsm button').forEach((b,j)=>{if(j<3)b.hidden=mode!=='DRIVE'&&!(mode==='BRAKE'&&j===0);if(!j)b.textContent=mode==='BRAKE'?'+200 мс':'22 см'})
+}
+all('#fsm button').forEach((b,i)=>b.onclick=()=>tick(i));tick(3)
+</script><style>#offline{display:none!important}</style><script>
+(()=>{
+const root=document.documentElement,reduceMotion=matchMedia('(prefers-reduced-motion: reduce)'),finePointer=matchMedia('(hover:hover) and (pointer:fine)');
+addEventListener('message',e=>{
+ if(e.source!==parent||!e.data?.ui)return;
+ root.classList.toggle('night',e.data.night);
+ if(root.classList.contains('focused')===e.data.concentrate)return;
+ const anchor=[...document.querySelectorAll('.course article section,.textbook main article :is(h1,h2,h3,p,form,figure)')].find(n=>n.getClientRects().length&&n.getBoundingClientRect().bottom>90);
+ const before=anchor?.getBoundingClientRect(),atTop=scrollY<12;
+ root.classList.toggle('focused',e.data.concentrate);
+ if(!atTop&&before)scrollBy({top:anchor.getBoundingClientRect().top-before.top,behavior:'instant'});
+ else scrollTo({top:0,behavior:'instant'});
+ if(!reduceMotion.matches)document.querySelector('main').animate([{opacity:.55,translate:'0 6px'},{opacity:1,translate:'0 0'}],{duration:270});
+ dispatchEvent(new Event('resize'))
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&root.classList.contains('focused'))parent.postMessage('exit-reading','*')});
+let prior;
+function clearTilt(){if(prior){prior.style.removeProperty('rotate');prior.classList.remove('tilting');prior=null}}
+addEventListener('pointermove',ev=>{
+ const el=ev.target.closest('.course section,.tile,.refbox,.fact,.examplebox,.figure');
+ if(prior!==el)clearTilt();
+ if(!el||reduceMotion.matches||!finePointer.matches||ev.pointerType!=='mouse'||root.classList.contains('focused')||ev.buttons)return;
+ const b=el.getBoundingClientRect();if(b.height>850)return;
+ const x=(ev.clientX-b.left)/b.width-.5,y=(ev.clientY-b.top)/b.height-.5;
+ prior=el;el.classList.add('tilting');el.style.rotate=(-y)+' '+x+' 0 '+(Math.hypot(x,y)*(b.width>540?1.8:4.2))+'deg'
+},{passive:true});
+document.documentElement.addEventListener('pointerleave',clearTilt);addEventListener('scroll',clearTilt,true);addEventListener('blur',clearTilt);
+if(!document.body.classList.contains('textbook'))return;
+for(const box of document.querySelectorAll('#modes,nav,#kinds,#list')){
+ let last;
+ function move(){
+ const target=box.querySelector('.active,.selected');
+ if(!target||!target.offsetWidth)return;
+ const r=target.getBoundingClientRect(),base=box.getBoundingClientRect();
+ const next={x:r.x-base.x,y:r.y-base.y,w:r.width,h:r.height};
+ if(last&&!reduceMotion.matches&&Math.hypot(next.x-last.x,next.y-last.y)>2){
+ const layer=document.createElement('span');
+ Object.assign(layer.style,{position:'absolute',pointerEvents:'none',borderRadius:'13px',left:next.x+box.scrollLeft+'px',top:next.y+box.scrollTop+'px',width:r.width+'px',height:r.height+'px',background:'linear-gradient(120deg,#4ddab258,#75ffe44a)',boxShadow:'inset 0 0 0 1px #56cda5a6',zIndex:2,transformOrigin:'top left'});
+ box.append(layer);
+ layer.animate([{transform:'translate('+(last.x-next.x)+'px,'+(last.y-next.y)+'px) scale('+last.w/r.width+','+last.h/r.height+')',opacity:.85},{transform:'none',opacity:.85,offset:.77},{opacity:0}],{duration:420,easing:'cubic-bezier(.22,.75,.22,1)'}).onfinish=()=>layer.remove()
+ }
+ last=next
+ }
+ box.style.position='relative';move();
+ new MutationObserver(move).observe(box,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+}
+})();
+</script>
+</body></html>
